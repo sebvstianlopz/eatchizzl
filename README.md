@@ -1,6 +1,6 @@
-# eatchizzl — website
+# Chizzl — website
 
-Website for **eatchizzl**, Korean fried chicken in Altamira Reserve, San Juan, Puerto Rico.
+Website for **Chizzl**, Korean fried chicken in Altamira Reserve, San Juan, Puerto Rico.
 Its job is to make visitors want the chicken and then **reserve on WhatsApp** or **call**.
 
 Plain HTML, CSS and JavaScript with no framework and no build step. It's bilingual: Spanish by default, with an ES/EN toggle.

@@ -1,11 +1,11 @@
 // ─────────────────────────────────────────────────────────────
-//  eatchizzl: business details used across the whole site.
+//  Chizzl: business details used across the whole site.
 //  Edit this file to change the WhatsApp number, phone, hours, etc.
 //  Values marked TODO are placeholders. Replace them before launch.
 // ─────────────────────────────────────────────────────────────
 
 export const CONFIG = {
-  name: 'eatchizzl',
+  name: 'Chizzl',
 
   // WhatsApp number in international format: country code + number, digits only.
   // Puerto Rico uses country code 1, so (787) 555-0123 is "17875550123".
@@ -27,7 +27,7 @@ export const CONFIG = {
   },
 
   // Text searched on Google Maps for the "Directions" links.
-  mapsQuery: 'eatchizzl, Altamira Reserve, San Juan, Puerto Rico',
+  mapsQuery: 'Chizzl, Altamira Reserve, San Juan, Puerto Rico',
 
   // Opening hours by weekday: 0 = Sunday … 6 = Saturday. null = closed.
   // 24-hour "HH:MM". Reservations are accepted until 1 hour before closing.

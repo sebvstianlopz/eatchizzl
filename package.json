@@ -2,7 +2,7 @@
   "name": "eatchizzl-website",
   "version": "1.0.0",
   "private": true,
-  "description": "Website for eatchizzl, Korean fried chicken in Altamira Reserve, San Juan, Puerto Rico.",
+  "description": "Website for Chizzl, Korean fried chicken in Altamira Reserve, San Juan, Puerto Rico.",
   "type": "module",
   "scripts": {
     "test": "node --test tests/*.test.js",

@@ -10,7 +10,7 @@ const LOCALES = { es: 'es-PR', en: 'en-US' };
 
 const LABELS = {
   es: {
-    intro: 'Hola eatchizzl, quiero reservar una mesa.',
+    intro: 'Hola Chizzl, quiero reservar una mesa.',
     name: 'Nombre',
     date: 'Fecha',
     time: 'Hora',
@@ -18,7 +18,7 @@ const LABELS = {
     notes: 'Notas',
   },
   en: {
-    intro: "Hi eatchizzl, I'd like to reserve a table.",
+    intro: "Hi Chizzl, I'd like to reserve a table.",
     name: 'Name',
     date: 'Date',
     time: 'Time',

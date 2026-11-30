@@ -35,3 +35,15 @@ test('no unused English keys', () => {
 test('script strings exist in both languages', () => {
   assert.deepEqual(Object.keys(STRINGS.en).sort(), Object.keys(STRINGS.es).sort());
 });
+
+test('pages use the brand name Chizzl (the Instagram handle may differ)', () => {
+  for (const page of pages) {
+    const html = readFileSync(new URL(page, root), 'utf8')
+      .replaceAll('instagram.com/eatchizzl', '')
+      .replaceAll('@eatchizzl', '');
+    assert.doesNotMatch(html, /eatchizzl/i, page);
+    assert.match(html, /Chizzl/);
+  }
+  const text = JSON.stringify(EN) + JSON.stringify(STRINGS);
+  assert.doesNotMatch(text, /eatchizzl/i);
+});

@@ -10,18 +10,18 @@ const STORAGE_KEY = 'eatchizzl-lang';
 /** English text for every data-i18n key used in the HTML pages. */
 export const EN = {
   // Meta
-  'meta.home.title': 'eatchizzl | Korean fried chicken in Altamira, San Juan',
+  'meta.home.title': 'Chizzl | Korean fried chicken in Altamira, San Juan',
   'meta.home.desc': 'Korean fried chicken, double-fried and glazed to order. New in Altamira Reserve, San Juan, Puerto Rico. Reserve your table on WhatsApp.',
-  'meta.menu.title': 'eatchizzl | Korean fried chicken menu',
+  'meta.menu.title': 'Chizzl | Korean fried chicken menu',
   'meta.menu.desc': 'Wings, boneless thigh and whole chicken, double-fried with soy garlic, yangnyeom and honey butter glazes. Altamira Reserve, San Juan.',
-  'meta.story.title': 'eatchizzl | Our story',
+  'meta.story.title': 'Chizzl | Our story',
   'meta.story.desc': 'Seoul-style fried chicken in Altamira Reserve, San Juan. Marinated for 24 hours, fried twice and glazed to order.',
-  'meta.reserve.title': 'eatchizzl | Reserve your table on WhatsApp',
-  'meta.reserve.desc': 'Reserve a table at eatchizzl, Altamira Reserve, San Juan. Pick a day and time and we confirm on WhatsApp.',
+  'meta.reserve.title': 'Chizzl | Reserve your table on WhatsApp',
+  'meta.reserve.desc': 'Reserve a table at Chizzl, Altamira Reserve, San Juan. Pick a day and time and we confirm on WhatsApp.',
 
   // Accessibility
   'a11y.skip': 'Skip to content',
-  'a11y.home': 'eatchizzl, home',
+  'a11y.home': 'Chizzl, home',
   'a11y.nav': 'Main',
   'a11y.openMenu': 'Open menu',
   'a11y.closeMenu': 'Close menu',
@@ -117,7 +117,7 @@ export const EN = {
 
   // Story
   'story.title': 'Seoul-style fried chicken, in San Juan.',
-  'story.p1': 'eatchizzl started with a craving: the fried chicken you eat in Seoul, crisp, glazed and served with a cold beer.',
+  'story.p1': 'Chizzl started with a craving: the fried chicken you eat in Seoul, crisp, glazed and served with a cold beer.',
   'story.p2': 'We opened in Altamira Reserve with a short menu and one obsession: every piece should reach your table as crisp as it leaves the fryer.',
   'story.p3': 'Come for a slow dinner, celebrate with friends or pick up your order on the way home.',
   'story.process.title': 'How we make it',
@@ -160,7 +160,7 @@ export const EN = {
   'img.soy': 'Korean fried chicken with a soy garlic glaze',
   'img.yangnyeom': 'Yangnyeom Korean fried chicken with a red gochujang glaze and peanuts',
   'img.honey': 'Korean fried chicken with a honey butter glaze',
-  'img.interior': 'The eatchizzl dining room with its neon sign and bingsu on the table',
+  'img.interior': 'The Chizzl dining room with its neon sign and bingsu on the table',
   'img.chimaek': 'Fried chicken, fries, tteokbokki and beers to share',
   'img.sides': 'Fries, pickled radish and seven dipping sauces',
   'img.fry': 'A basket of golden chicken being lifted out of the oil',
@@ -170,7 +170,7 @@ export const EN = {
 export const STRINGS = {
   es: {
     switchTo: 'Switch to English',
-    waGreeting: 'Hola eatchizzl, quiero reservar una mesa.',
+    waGreeting: 'Hola Chizzl, quiero reservar una mesa.',
     today: 'hoy',
     pickTime: 'Elige una hora',
     noTimes: 'Cerrado ese día',
@@ -194,7 +194,7 @@ export const STRINGS = {
   },
   en: {
     switchTo: 'Cambiar a español',
-    waGreeting: "Hi eatchizzl, I'd like to reserve a table.",
+    waGreeting: "Hi Chizzl, I'd like to reserve a table.",
     today: 'today',
     pickTime: 'Pick a time',
     noTimes: 'Closed that day',

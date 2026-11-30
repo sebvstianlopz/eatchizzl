@@ -82,7 +82,7 @@ test('party size must be a whole number from 1 to 20', () => {
 
 test('builds the Spanish WhatsApp message', () => {
   const msg = buildReservationMessage(valid, 'es');
-  assert.match(msg, /^Hola eatchizzl, quiero reservar una mesa\./);
+  assert.match(msg, /^Hola Chizzl, quiero reservar una mesa\./);
   assert.match(msg, /Nombre: Ana Rivera/);
   assert.match(msg, /Fecha: sábado, 5 de diciembre de 2026/);
   assert.match(msg, /Hora: 7:30/);
@@ -92,7 +92,7 @@ test('builds the Spanish WhatsApp message', () => {
 
 test('builds the English WhatsApp message', () => {
   const msg = buildReservationMessage(valid, 'en');
-  assert.match(msg, /^Hi eatchizzl, I'd like to reserve a table\./);
+  assert.match(msg, /^Hi Chizzl, I'd like to reserve a table\./);
   assert.match(msg, /Name: Ana Rivera/);
   assert.match(msg, /Date: Saturday, December 5, 2026/);
   assert.match(msg, /Time: 7:30\sPM/);
