@@ -1,0 +1,145 @@
+/* ─────────────────────────────────────────────────────────────
+   Scroll-driven mosaic reveal (home page). All rules scoped to .atlas.
+   Layout modes are set by js/atlas.js on [data-mode]:
+     desktop  → pinned: 376.25vh runway, 100vh sticky frame, scroll-scrubbed
+     mobile   → one-viewport composition, reveal plays from the Preview button
+     reduced  → finished mosaic, no runway, no automatic motion
+   Without JavaScript the section shows the composed opening frame.
+   ───────────────────────────────────────────────────────────── */
+
+.atlas {
+  --atlas-controls-h: 60px;
+  background: var(--crimson);
+  color: var(--rice);
+  position: relative;
+}
+.atlas :focus-visible { outline-color: var(--rice); }
+
+/* Outer runway must not clip, or sticky positioning breaks. */
+.atlas__runway { position: relative; }
+.atlas[data-mode='desktop'] .atlas__runway { height: 376.25vh; }
+
+.atlas__sticky {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  height: calc(100svh - var(--header-h) - var(--bar-h));
+  min-height: 560px;
+}
+.atlas[data-mode='desktop'] .atlas__sticky {
+  position: sticky; top: 0;
+  height: 100vh;
+  /* The site header overlays the top of the pinned frame. */
+  padding-top: var(--header-h);
+}
+.atlas[data-mode='reduced'] .atlas__sticky { height: auto; min-height: 0; }
+
+/* The frame: the only element that clips. */
+.atlas__stage { position: relative; overflow: clip; isolation: isolate; }
+.atlas[data-mode='reduced'] .atlas__stage { aspect-ratio: 1440 / 760; max-height: 86vh; width: 100%; }
+
+/* Mosaic on a 1440×760 canvas, centered, scaled about 704px 380px. */
+.atlas__mosaic {
+  position: absolute; inset: 0; z-index: 1;
+  clip-path: inset(50%);
+  will-change: clip-path;
+}
+.atlas__canvas {
+  position: absolute;
+  left: calc(50% - 720px); top: calc(50% - 380px);
+  width: 1440px; height: 760px;
+  transform-origin: 704px 380px;
+  will-change: transform;
+}
+.atlas__tile {
+  position: absolute; display: block;
+  object-fit: cover; /* crops, never stretches */
+  border-radius: 6px;
+  background: var(--char);
+}
+
+/* Four photographic fragments in the frame's corners. */
+.atlas__corners { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
+.atlas__corner {
+  position: absolute; width: 23%; height: 32%;
+  object-fit: cover; border-radius: 10px; background: var(--char);
+  will-change: transform, opacity;
+}
+.atlas__corner[data-corner='tl'] { left: 3%; top: 5%; }
+.atlas__corner[data-corner='tr'] { right: 3%; top: 5%; }
+.atlas__corner[data-corner='bl'] { left: 3%; bottom: 5%; }
+.atlas__corner[data-corner='br'] { right: 3%; bottom: 5%; }
+
+/* Oversized type. */
+.atlas__brand, .atlas__headline, .atlas__phrase {
+  position: absolute; left: 0; right: 0; z-index: 3;
+  margin: 0; text-align: center; pointer-events: none;
+  will-change: transform, opacity;
+}
+.atlas__brand {
+  top: 7%;
+  font-family: var(--font-body); font-weight: 600; letter-spacing: -0.03em;
+  font-size: clamp(1.25rem, 1rem + 1vw, 2rem);
+}
+.atlas__headline {
+  top: 40%; transform: translateY(-50%);
+  font-size: clamp(3rem, 1rem + 8vw, 9.5rem);
+  padding-inline: 4%;
+}
+.atlas__phrase {
+  top: 50%; transform: translateY(calc(-50% + var(--phrase-rest, 22%)));
+  font-family: var(--font-display); text-transform: uppercase; line-height: 0.92;
+  font-size: clamp(2.5rem, 0.5rem + 8vw, 9.5rem);
+  display: flex; justify-content: center; gap: 0.28em; flex-wrap: nowrap;
+  white-space: nowrap;
+}
+.atlas__word { display: inline-block; will-change: transform; }
+.atlas__word:last-child { color: var(--red-on-dark); }
+
+/* Controls sit outside the artwork, under the frame. */
+.atlas__controls {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px;
+  min-height: var(--atlas-controls-h);
+  padding: 8px var(--gutter);
+  background: rgb(23 18 15 / 0.35);
+  border-top: 1px solid rgb(239 231 218 / 0.14);
+}
+.atlas__controls[hidden] { display: none; }
+.atlas__btn {
+  min-height: 40px; padding: 0 1em; border-radius: var(--radius);
+  border: 1px solid rgb(239 231 218 / 0.5); background: transparent; color: var(--rice);
+  font: inherit; font-size: 0.875rem; font-weight: 600; cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+.atlas__btn:hover { background: var(--rice); color: var(--char); }
+.atlas__btn--preview { background: var(--rice); color: var(--char); border-color: var(--rice); }
+.atlas__btn--preview:hover { background: #fff8ec; }
+.atlas__btn { display: inline-flex; align-items: center; gap: 0.45em; }
+.atlas__btn svg { width: 16px; height: 16px; flex: none; }
+.atlas[data-mode='desktop'] .atlas__btn--preview { display: none; }
+/* On phones the preview button doubles as Replay, and Pause is icon-only (it keeps its aria-label). */
+.atlas[data-mode='mobile'] [data-atlas-replay] { display: none; }
+.atlas[data-mode='mobile'] .atlas__btn--icon { width: 44px; padding: 0; justify-content: center; }
+.atlas[data-mode='mobile'] .atlas__btn-label { display: none; }
+
+/* Phones and tablets: a composed one-viewport opening frame. */
+@media (max-width: 63.99rem) {
+  .atlas__corner { width: 40%; height: 22%; }
+  .atlas__corner[data-corner='tl'], .atlas__corner[data-corner='tr'] { top: 3%; }
+  .atlas__corner[data-corner='bl'], .atlas__corner[data-corner='br'] { bottom: 3%; }
+  .atlas__brand { top: 25%; }
+  .atlas__controls { gap: 6px; }
+  .atlas__btn { min-height: 44px; padding: 0 0.9em; font-size: 0.8125rem; }
+  .atlas__headline { top: 45%; font-size: clamp(2.6rem, 1rem + 9vw, 5.5rem); }
+  .atlas__phrase { font-size: clamp(2rem, 0.6rem + 7vw, 4.5rem); --phrase-rest: 120%; }
+}
+
+/* Reduced motion: only the finished mosaic. Text and fragments are not shown. */
+.atlas[data-mode='reduced'] .atlas__mosaic { clip-path: none; }
+.atlas[data-mode='reduced'] .atlas__corners,
+.atlas[data-mode='reduced'] .atlas__brand,
+.atlas[data-mode='reduced'] .atlas__phrase { display: none; }
+/* Keep the heading for screen readers; the finished mosaic is the visual. */
+.atlas[data-mode='reduced'] .atlas__headline {
+  position: absolute !important; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap; padding: 0;
+}

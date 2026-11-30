@@ -3,6 +3,7 @@ import { CONFIG, mapsUrl } from './config.js';
 import { applyLang, getLang, saveLang, t } from './i18n.js';
 import { validateReservation, buildReservationMessage, buildWhatsAppUrl } from './reservation.js';
 import { groupHours, timeSlots } from './hours.js';
+import { createAtlas } from './atlas.js';
 
 let lang = getLang();
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
@@ -56,6 +57,7 @@ function setLang(next) {
   });
   renderDetails();
   form?.refresh();
+  atlas?.refreshText();
 }
 
 document.addEventListener('click', (e) => {
@@ -223,4 +225,9 @@ function initForm(el) {
   };
 }
 
+// ── Mosaic reveal (home page only) ───────────────────────────
+const atlasSection = document.querySelector('[data-atlas]');
+const atlas = atlasSection ? createAtlas(atlasSection, { text: (key) => t(lang, key) }) : null;
+
 setLang(lang);
+atlas?.init();

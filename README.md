@@ -28,12 +28,16 @@ Search the project for `TODO`.
 
 ## Photos
 
-`assets/images/` holds **placeholder images** in the brand colors. Replace each one with a real photo
-under the same name, in two widths (WebP):
+`assets/images/` holds **placeholder images**. Replace each one with a real photo under the same
+name, in two widths (WebP).
+
+**Art direction:** moody and cinematic. Dark backgrounds (charcoal, deep red), warm side light,
+visible steam and glossy glaze, a touch of red light. Avoid bright white or busy backgrounds.
 
 | Name | Shape | Used for |
 |---|---|---|
-| `hero-chicken` | 4:5 portrait | Home hero (shoot on a pale sage/celadon surface so it blends into the page) |
+| `atlas-1`, `atlas-2`, `atlas-3` | 3:2 landscape, dish away from the edges | Home scroll reveal: each is cropped several ways into the 10-tile mosaic and the 4 corner photos |
+| `hero-chicken` | square or 4:5, dish centered | Home hero (shown as a circle on the red sun) |
 | `flavor-soy-garlic`, `flavor-yangnyeom`, `flavor-honey-butter` | square | Glaze photos (shown as circles) |
 | `chimaek` | 4:5 portrait | Menu: chicken with beer |
 | `sides` | 4:3 | Menu: sides |
@@ -45,6 +49,22 @@ Each needs `<name>-lg.webp` (1400 px wide) and `<name>-sm.webp` (700 px wide). W
 ```bash
 python3 -c "from PIL import Image; im=Image.open('photo.jpg'); [im.resize((w, round(im.height*w/im.width))).save(f'assets/images/hero-chicken-{s}.webp', quality=80) for s,w in (('lg',1400),('sm',700))]"
 ```
+
+## Scroll reveal (home page)
+
+The crimson section after the hero ("Pollo frito coreano. / Crujiente. Jugoso.") is a scroll-driven
+mosaic reveal. Code: `js/atlas-math.js` (timing math, unit-tested), `js/atlas.js` (controller) and
+`css/atlas.css`.
+
+- **Desktop (64rem / 1024px and wider):** the section pins for one screen while you scroll
+  (a 376.25vh runway). The corner photos fly out, the headline fades, the two words split apart and
+  the mosaic opens from the center. Scrolling back up reverses it, and the page continues normally after.
+- **Phones and tablets:** a single-screen composition. "Ver la revelación" plays the same reveal and
+  then becomes "Repetir".
+- **Reduced motion** (system setting): the finished mosaic is shown with no animation.
+- **Controls** under the artwork: Skip animation, Pause/Play, Replay.
+- Motion is smoothed with exponential smoothing (rate 10/s). It is close to, but not identical to,
+  the spring easing of the design it is based on.
 
 ## Translations
 

@@ -148,12 +148,19 @@ export const EN = {
   'form.submit': 'Continue on WhatsApp',
   'form.callHint': 'Prefer to call?',
 
+  // Mosaic reveal
+  'atlas.headline': 'Korean fried chicken.',
+  'atlas.word1': 'Crisp.',
+  'atlas.word2': 'Juicy.',
+  'atlas.skip': 'Skip animation',
+  'atlas.replay': 'Replay',
+
   // Image descriptions
-  'img.hero': 'Korean fried chicken with a soy garlic glaze, sesame and scallions, on a celadon green ceramic plate',
+  'img.hero': 'Korean fried chicken with a soy garlic glaze, sesame and scallions',
   'img.soy': 'Korean fried chicken with a soy garlic glaze',
   'img.yangnyeom': 'Yangnyeom Korean fried chicken with a red gochujang glaze and peanuts',
   'img.honey': 'Korean fried chicken with a honey butter glaze',
-  'img.interior': 'The eatchizzl dining room with light oak tables and sage green walls',
+  'img.interior': 'The eatchizzl dining room in Altamira Reserve',
   'img.chimaek': 'Korean fried chicken next to a cold beer',
   'img.sides': 'Pickled radish, fries and cabbage salad',
   'img.fry': 'A basket of golden chicken being lifted out of the oil',
@@ -177,6 +184,13 @@ export const STRINGS = {
     opened: 'Abrimos WhatsApp con tu mensaje. Envíalo y te confirmamos la mesa.',
     openedFallback: '¿No se abrió?',
     openAgain: 'Abrir WhatsApp',
+    'atlas.preview': 'Ver la revelación',
+    'atlas.replay': 'Repetir',
+    'atlas.pause': 'Pausar',
+    'atlas.play': 'Reanudar',
+    'atlas.alt1': 'Pollo frito coreano glaseado de cerca',
+    'atlas.alt2': 'Una mesa con varios platos de pollo frito para compartir',
+    'atlas.alt3': 'El comedor de eatchizzl de noche',
   },
   en: {
     switchTo: 'Cambiar a español',
@@ -194,6 +208,13 @@ export const STRINGS = {
     opened: "We opened WhatsApp with your message. Send it and we'll confirm your table.",
     openedFallback: "Didn't open?",
     openAgain: 'Open WhatsApp',
+    'atlas.preview': 'Preview the reveal',
+    'atlas.replay': 'Replay',
+    'atlas.pause': 'Pause',
+    'atlas.play': 'Play',
+    'atlas.alt1': 'A close-up of glazed Korean fried chicken',
+    'atlas.alt2': 'A table with several plates of fried chicken to share',
+    'atlas.alt3': 'The eatchizzl dining room at night',
   },
 };
 
