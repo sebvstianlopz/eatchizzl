@@ -115,8 +115,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .btn svg { width: 1.2em; height: 1.2em; flex: none; }
 .btn--ghost { --btn-bg: transparent; --btn-fg: var(--char); --btn-border: var(--char); }
 .btn--ghost:hover { --btn-bg: var(--char); --btn-fg: var(--rice); --btn-border: var(--char); }
-.on-dark .btn--ghost, .btn--ghost-light { --btn-bg: transparent; --btn-fg: var(--rice); --btn-border: rgb(239 231 218 / 0.6); }
-.on-dark .btn--ghost:hover, .btn--ghost-light:hover { --btn-bg: var(--rice); --btn-fg: var(--char); --btn-border: var(--rice); }
+.on-dark .btn--ghost, .hero .btn--ghost, .page-intro .btn--ghost, .btn--ghost-light { --btn-bg: transparent; --btn-fg: var(--rice); --btn-border: rgb(239 231 218 / 0.6); }
+.on-dark .btn--ghost:hover, .hero .btn--ghost:hover, .page-intro .btn--ghost:hover, .btn--ghost-light:hover { --btn-bg: var(--rice); --btn-fg: var(--char); --btn-border: var(--rice); }
 .btn--light { --btn-bg: var(--rice); --btn-fg: var(--char); --btn-border: var(--rice); }
 .btn--light:hover { --btn-bg: #fff8ec; --btn-border: #fff8ec; }
 .btn--small { min-height: 42px; padding: 0 1.15em; font-size: 0.9375rem; }

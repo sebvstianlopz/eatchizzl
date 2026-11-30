@@ -156,13 +156,13 @@ export const EN = {
   'atlas.replay': 'Replay',
 
   // Image descriptions
-  'img.hero': 'Korean fried chicken with a soy garlic glaze, sesame and scallions',
+  'img.hero': 'Glazed Korean fried chicken with sesame, served with tongs',
   'img.soy': 'Korean fried chicken with a soy garlic glaze',
   'img.yangnyeom': 'Yangnyeom Korean fried chicken with a red gochujang glaze and peanuts',
   'img.honey': 'Korean fried chicken with a honey butter glaze',
-  'img.interior': 'The eatchizzl dining room in Altamira Reserve',
-  'img.chimaek': 'Korean fried chicken next to a cold beer',
-  'img.sides': 'Pickled radish, fries and cabbage salad',
+  'img.interior': 'The eatchizzl dining room with its neon sign and bingsu on the table',
+  'img.chimaek': 'Fried chicken, fries, tteokbokki and beers to share',
+  'img.sides': 'Fries, pickled radish and seven dipping sauces',
   'img.fry': 'A basket of golden chicken being lifted out of the oil',
 };
 
@@ -188,9 +188,9 @@ export const STRINGS = {
     'atlas.replay': 'Repetir',
     'atlas.pause': 'Pausar',
     'atlas.play': 'Reanudar',
-    'atlas.alt1': 'Pollo frito coreano glaseado de cerca',
-    'atlas.alt2': 'Una mesa con varios platos de pollo frito para compartir',
-    'atlas.alt3': 'El comedor de eatchizzl de noche',
+    'atlas.alt1': 'Pollo frito coreano con papas, rábano encurtido, pepino y siete salsas',
+    'atlas.alt2': 'Una mesa con pollo frito, papas, tteokbokki y cervezas',
+    'atlas.alt3': 'Bingsu de fresa, mango, almendra y galleta en el comedor',
   },
   en: {
     switchTo: 'Cambiar a español',
@@ -212,9 +212,9 @@ export const STRINGS = {
     'atlas.replay': 'Replay',
     'atlas.pause': 'Pause',
     'atlas.play': 'Play',
-    'atlas.alt1': 'A close-up of glazed Korean fried chicken',
-    'atlas.alt2': 'A table with several plates of fried chicken to share',
-    'atlas.alt3': 'The eatchizzl dining room at night',
+    'atlas.alt1': 'Korean fried chicken with fries, pickled radish, cucumber and seven sauces',
+    'atlas.alt2': 'A table with fried chicken, fries, tteokbokki and beers',
+    'atlas.alt3': 'Strawberry, mango, almond and cookie bingsu in the dining room',
   },
 };
 

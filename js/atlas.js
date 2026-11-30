@@ -5,10 +5,9 @@
 // exponential smoothing at 10/s, which is close but not an identical trajectory.
 import { progressFromTop, smoothStep, coverScale, frameState, TILES, CORNERS } from './atlas-math.js';
 
-const SOURCES = [1, 2, 3].map((n) => ({
-  sm: `assets/images/atlas-${n}-sm.webp`,
-  lg: `assets/images/atlas-${n}-lg.webp`,
-}));
+// The restaurant's own photos (≤ 865px wide), loaded at full size for every tile:
+// 1 = top-down spread with sauces, 2 = shared table with tteokbokki and beers, 3 = bingsu in the dining room.
+const SOURCES = [1, 2, 3].map((n) => `assets/images/atlas-${n}-lg.webp`);
 const PREVIEW_SECONDS = 3.6; // mobile "Preview reveal": same frames, played over time
 const DESKTOP_QUERY = '(min-width: 64rem)';
 const REDUCED_QUERY = '(prefers-reduced-motion: reduce)';
@@ -58,42 +57,46 @@ export function createAtlas(section, { text }) {
   let cornerImgs = [];
 
   // ── Media ──────────────────────────────────────────────────
-  function makeImg(img, pos, className, sizes) {
-    const node = new Image();
-    node.className = className;
-    node.decoding = 'async';
-    node.alt = '';
-    node.srcset = `${SOURCES[img].sm} 700w, ${SOURCES[img].lg} 1400w`;
-    node.sizes = sizes;
-    node.src = SOURCES[img].sm;
-    node.style.objectPosition = pos;
-    node.dataset.img = img;
-    return node;
+  // A crop = a clipping frame around the photo. object-position picks the area and
+  // `zoom` scales into it (from that same point), so each repeat shows a different detail.
+  function makeCrop({ img, pos, zoom = 1 }, className) {
+    const frame = document.createElement('span');
+    frame.className = className;
+    const photo = new Image();
+    photo.className = 'atlas__img';
+    photo.decoding = 'async';
+    photo.alt = '';
+    photo.src = SOURCES[img];
+    Object.assign(photo.style, { objectPosition: pos, transformOrigin: pos, transform: `scale(${zoom})` });
+    frame.dataset.img = img;
+    frame.append(photo);
+    return frame;
   }
 
   function buildMedia() {
     const seen = new Set();
     tiles = TILES.map((t) => {
-      const node = makeImg(t.img, t.pos, 'atlas__tile', `${Math.ceil((t.w / 1440) * 100)}vw`);
+      const node = makeCrop(t, 'atlas__tile');
       Object.assign(node.style, { left: `${t.x}px`, top: `${t.y}px`, width: `${t.w}px`, height: `${t.h}px` });
       // Describe each photo once; repeats are decorative crops.
       if (!seen.has(t.img)) { seen.add(t.img); node.dataset.describe = 'true'; }
       return node;
     });
     cornerImgs = CORNERS.map((c) => {
-      const node = makeImg(c.img, c.pos, 'atlas__corner', '(min-width: 64rem) 23vw, 40vw');
+      const node = makeCrop(c, 'atlas__corner');
       node.dataset.corner = c.corner;
       return node;
     });
     el.canvas.replaceChildren(...tiles);
     el.corners.replaceChildren(...cornerImgs);
     labelImages();
-    return Promise.all([...tiles, ...cornerImgs].map((img) => img.decode().catch(() => {})));
+    const photos = [...tiles, ...cornerImgs].map((frame) => frame.firstChild);
+    return Promise.all(photos.map((photo) => photo.decode().catch(() => {})));
   }
 
   function labelImages() {
-    tiles.forEach((img) => {
-      img.alt = img.dataset.describe ? text(`atlas.alt${Number(img.dataset.img) + 1}`) : '';
+    tiles.forEach((frame) => {
+      frame.firstChild.alt = frame.dataset.describe ? text(`atlas.alt${Number(frame.dataset.img) + 1}`) : '';
     });
   }
 

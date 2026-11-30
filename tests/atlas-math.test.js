@@ -118,6 +118,10 @@ test('ten tiles from three photos fit inside the 1440×760 canvas without overla
   }
 });
 
+test('every crop zooms in (≥ 1) and never shrinks a photo inside its frame', () => {
+  for (const c of [...TILES, ...CORNERS]) assert.ok((c.zoom ?? 1) >= 1, JSON.stringify(c));
+});
+
 test('four corner fragments, one per corner', () => {
   assert.deepEqual(CORNERS.map((c) => c.corner).sort(), ['bl', 'br', 'tl', 'tr']);
 });

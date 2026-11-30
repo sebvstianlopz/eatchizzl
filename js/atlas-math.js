@@ -31,26 +31,29 @@ export function smoothStep(current, target, dt, rate = SMOOTHING_RATE) {
 export const coverScale = (width, height) => Math.max(width / CANVAS.width, height / CANVAS.height);
 
 // Ten editorial crops from three photos, on the 1440×760 canvas (16px gutters).
-// pos = object-position, so each repeat of a photo shows a different crop.
+// pos = the area shown (object-position); zoom scales in from that point so each repeat is a distinct detail.
+// img 0 = top-down spread (fries, radish, sauces, glazed chicken, cucumber; logo top right)
+// img 1 = shared table (beers, chicken, fries, tteokbokki; caption bottom left)
+// img 2 = bingsu in the dining room (neon sign top left, bowls below)
 export const TILES = [
-  { x: 0, y: 0, w: 336, h: 372, img: 0, pos: '30% 40%' },
-  { x: 0, y: 388, w: 160, h: 372, img: 1, pos: '20% 50%' },
-  { x: 176, y: 388, w: 160, h: 372, img: 2, pos: '75% 50%' },
-  { x: 352, y: 0, w: 352, h: 240, img: 2, pos: '50% 30%' },
-  { x: 352, y: 256, w: 352, h: 504, img: 0, pos: '60% 55%' },
-  { x: 720, y: 0, w: 368, h: 504, img: 1, pos: '45% 50%' },
-  { x: 720, y: 520, w: 368, h: 240, img: 2, pos: '50% 80%' },
-  { x: 1104, y: 0, w: 336, h: 240, img: 0, pos: '85% 20%' },
-  { x: 1104, y: 256, w: 336, h: 248, img: 1, pos: '70% 40%' },
-  { x: 1104, y: 520, w: 336, h: 240, img: 0, pos: '20% 85%' },
+  { x: 0, y: 0, w: 336, h: 372, img: 0, pos: '16% 94%', zoom: 1.7 },   // glazed chicken
+  { x: 0, y: 388, w: 160, h: 372, img: 0, pos: '8% 42%', zoom: 1.3 },   // pickled radish
+  { x: 176, y: 388, w: 160, h: 372, img: 2, pos: '24% 16%', zoom: 1.7 }, // neon sign
+  { x: 352, y: 0, w: 352, h: 240, img: 2, pos: '40% 74%', zoom: 1.6 },  // strawberry bingsu
+  { x: 352, y: 256, w: 352, h: 504, img: 0, pos: '86% 52%', zoom: 1.6 }, // sauce cups
+  { x: 720, y: 0, w: 368, h: 504, img: 1, pos: '50% 28%', zoom: 1.35 },  // beers and chicken
+  { x: 720, y: 520, w: 368, h: 240, img: 1, pos: '96% 84%', zoom: 1.8 }, // tteokbokki
+  { x: 1104, y: 0, w: 336, h: 240, img: 0, pos: '18% 6%', zoom: 1.7 },  // fries
+  { x: 1104, y: 256, w: 336, h: 248, img: 2, pos: '90% 74%', zoom: 1.7 }, // mango bingsu
+  { x: 1104, y: 520, w: 336, h: 240, img: 0, pos: '66% 94%', zoom: 1.9 }, // cucumber
 ];
 
 // Four photographic fragments that start in the frame's corners and leave toward them.
 export const CORNERS = [
-  { corner: 'tl', img: 1, pos: '35% 35%', dx: -1, dy: -1 },
-  { corner: 'tr', img: 2, pos: '60% 40%', dx: 1, dy: -1 },
-  { corner: 'bl', img: 2, pos: '30% 70%', dx: -1, dy: 1 },
-  { corner: 'br', img: 0, pos: '65% 60%', dx: 1, dy: 1 },
+  { corner: 'tl', img: 1, pos: '45% 10%', zoom: 1.2, dx: -1, dy: -1 },  // beers
+  { corner: 'tr', img: 2, pos: '50% 74%', zoom: 1.3, dx: 1, dy: -1 },  // bingsu
+  { corner: 'bl', img: 0, pos: '20% 92%', zoom: 1.5, dx: -1, dy: 1 },  // glazed chicken
+  { corner: 'br', img: 0, pos: '82% 50%', zoom: 1.5, dx: 1, dy: 1 },   // sauces
 ];
 
 /** Every layer's state for progress p in a frame of vw × vh pixels. */

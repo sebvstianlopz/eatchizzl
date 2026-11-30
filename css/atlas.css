@@ -51,17 +51,20 @@
   will-change: transform;
 }
 .atlas__tile {
-  position: absolute; display: block;
-  object-fit: cover; /* crops, never stretches */
+  position: absolute; display: block; overflow: hidden;
   border-radius: 6px;
   background: var(--char);
+}
+.atlas__img {
+  display: block; width: 100%; height: 100%;
+  object-fit: cover; /* crops, never stretches */
 }
 
 /* Four photographic fragments in the frame's corners. */
 .atlas__corners { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
 .atlas__corner {
-  position: absolute; width: 23%; height: 32%;
-  object-fit: cover; border-radius: 10px; background: var(--char);
+  position: absolute; display: block; overflow: hidden; width: 23%; height: 32%;
+  border-radius: 10px; background: var(--char);
   will-change: transform, opacity;
 }
 .atlas__corner[data-corner='tl'] { left: 3%; top: 5%; }
