@@ -93,7 +93,7 @@
   white-space: nowrap;
 }
 .atlas__word { display: inline-block; will-change: transform; }
-.atlas__word:last-child { color: var(--red-on-dark); }
+.atlas__word:last-child { color: #ff8f7e; } /* 4.85:1 on crimson: AA at any size */
 
 /* Controls sit outside the artwork, under the frame. */
 .atlas__controls {

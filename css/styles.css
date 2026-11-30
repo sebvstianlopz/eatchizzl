@@ -295,7 +295,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .craft :focus-visible { outline-color: var(--rice); }
 .craft__line { font-family: var(--font-display); text-transform: uppercase; font-size: var(--step-5); line-height: 0.95; }
 .craft__line span { display: block; }
-.craft__line span:nth-child(2) { color: var(--char); }
 .craft__foot { margin-top: 2.5rem; }
 .craft .link { text-decoration-color: var(--rice); }
 
