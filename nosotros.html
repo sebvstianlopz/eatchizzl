@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title data-i18n="meta.story.title">eatchizzl | Nuestra historia</title>
+  <meta name="description" data-i18n-attr="content:meta.story.desc" content="Pollo frito al estilo de Seúl en Altamira Reserve, San Juan. Marinado 24 horas, frito dos veces y glaseado al momento.">
+  <meta name="theme-color" content="#e2e8df">
+  <link rel="canonical" href="nosotros.html">
+  <meta property="og:type" content="restaurant">
+  <meta property="og:title" content="eatchizzl | Nuestra historia">
+  <meta property="og:description" content="Pollo frito al estilo de Seúl en Altamira Reserve, San Juan. Marinado 24 horas, frito dos veces y glaseado al momento.">
+  <meta property="og:image" content="assets/images/double-fry-lg.webp">
+  <meta property="og:locale" content="es_PR">
+  <meta property="og:locale:alternate" content="en_US">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body data-page="nosotros">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="logo" href="index.html" aria-label="eatchizzl, inicio" data-i18n-attr="aria-label:a11y.home">eatchizzl<span class="logo__ko" aria-hidden="true">치킨</span></a>
+      <nav class="nav" aria-label="Principal" data-i18n-attr="aria-label:a11y.nav">
+        <ul>
+          <li><a href="menu.html" data-i18n="nav.menu">Menú</a></li>
+          <li><a href="nosotros.html" aria-current="page" data-i18n="nav.story">Nosotros</a></li>
+          <li><a href="reservar.html" data-i18n="nav.visit">Visítanos</a></li>
+        </ul>
+      </nav>
+      <button class="lang-toggle" type="button" data-lang-toggle aria-label="Switch to English">
+        <span data-lang="es">ES</span><span class="lang-toggle__sep" aria-hidden="true">/</span><span data-lang="en">EN</span>
+      </button>
+      <a class="btn btn--small header-cta" href="reservar.html" data-i18n="cta.reserve">Reservar mesa</a>
+      <button class="menu-btn" type="button" data-menu-open aria-label="Abrir menú" data-i18n-attr="aria-label:a11y.openMenu" aria-expanded="false" aria-controls="mobile-nav">
+        <svg aria-hidden="true"><use href="assets/icons.svg#menu"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobile-nav" role="dialog" aria-modal="true" aria-label="Menú" data-i18n-attr="aria-label:nav.menu">
+    <div class="mobile-nav__top">
+      <a class="logo" href="index.html">eatchizzl<span class="logo__ko" aria-hidden="true">치킨</span></a>
+      <button class="menu-btn" type="button" data-menu-close aria-label="Cerrar menú" data-i18n-attr="aria-label:a11y.closeMenu">
+        <svg aria-hidden="true"><use href="assets/icons.svg#close"/></svg>
+      </button>
+    </div>
+    <ul>
+      <li><a href="index.html" data-i18n="nav.home">Inicio</a></li>
+      <li><a href="menu.html" data-i18n="nav.menu">Menú</a></li>
+      <li><a href="nosotros.html" aria-current="page" data-i18n="nav.story">Nosotros</a></li>
+      <li><a href="reservar.html" data-i18n="nav.visit">Visítanos</a></li>
+    </ul>
+    <div class="mobile-nav__foot">
+      <a class="btn" href="reservar.html" data-i18n="cta.reserve">Reservar mesa</a>
+      <p data-address>Altamira Reserve, San Juan, PR</p>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="page-intro">
+      <div class="wrap">
+        <h1 class="page-intro__title" data-i18n="story.title">Pollo frito al estilo de Seúl, en San Juan.</h1>
+      </div>
+    </section>
+
+    <section class="section--tight">
+      <div class="wrap">
+        <img class="story-hero" src="assets/images/interior-lg.webp"
+             srcset="assets/images/interior-sm.webp 700w, assets/images/interior-lg.webp 1400w"
+             sizes="100vw" width="1400" height="1050"
+             alt="Comedor de eatchizzl con mesas de roble claro y paredes verde salvia" data-i18n-attr="alt:img.interior">
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap story-text">
+        <p data-i18n="story.p1">eatchizzl nació de un antojo: el pollo frito que se come en Seúl, crujiente, glaseado y servido con una cerveza fría.</p>
+        <p data-i18n="story.p2">Abrimos en Altamira Reserve con un menú corto y una sola obsesión: que cada pieza llegue a tu mesa tan crujiente como sale de la freidora.</p>
+        <p data-i18n="story.p3">Ven a comer con calma, celebra algo con amigos o pasa a recoger tu orden de camino a casa.</p>
+      </div>
+    </section>
+
+    <section class="section section--flush-top" aria-labelledby="process-title">
+      <div class="wrap process">
+        <img class="process__photo" src="assets/images/double-fry-sm.webp"
+             srcset="assets/images/double-fry-sm.webp 700w, assets/images/double-fry-lg.webp 1400w"
+             sizes="(min-width: 900px) 50vw, 100vw" width="1400" height="1050" loading="lazy"
+             alt="Canasta de pollo dorado saliendo del aceite" data-i18n-attr="alt:img.fry">
+        <div>
+          <h2 class="section__title" id="process-title" data-i18n="story.process.title">Cómo lo hacemos</h2>
+          <ol class="steps">
+            <li class="step"><h3 class="step__title" data-i18n="story.step1.t">Marinamos</h3><p class="step__text" data-i18n="story.step1.d">El pollo reposa 24 horas en un adobo de ajo, jengibre y especias.</p></li>
+            <li class="step"><h3 class="step__title" data-i18n="story.step2.t">Primera fritura</h3><p class="step__text" data-i18n="story.step2.d">A temperatura media, para cocinarlo por dentro y dejarlo jugoso.</p></li>
+            <li class="step"><h3 class="step__title" data-i18n="story.step3.t">Reposo</h3><p class="step__text" data-i18n="story.step3.d">Unos minutos fuera del aceite para que suelte la humedad.</p></li>
+            <li class="step"><h3 class="step__title" data-i18n="story.step4.t">Segunda fritura</h3><p class="step__text" data-i18n="story.step4.d">Más caliente y más corta. Aquí nace la capa fina que cruje.</p></li>
+            <li class="step"><h3 class="step__title" data-i18n="story.step5.t">Glaseado</h3><p class="step__text" data-i18n="story.step5.d">Lo glaseamos justo antes de servir, para que no pierda el crujido.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="wrap cta-band__inner">
+        <h2 class="cta-band__title" id="cta-title" data-i18n="band.title">Tu mesa ya está esperando.</h2>
+        <p class="cta-band__text" data-i18n="band.text">Escríbenos por WhatsApp con el día, la hora y cuántos son. Te confirmamos enseguida.</p>
+        <div class="cta-band__actions">
+          <a class="btn btn--light" href="https://wa.me/17875550123" data-wa target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="assets/icons.svg#whatsapp"/></svg>
+            <span data-i18n="cta.whatsapp">Reservar por WhatsApp</span>
+          </a>
+          <a class="btn btn--ghost-light" href="tel:+17875550123" data-tel>
+            <svg aria-hidden="true"><use href="assets/icons.svg#phone"/></svg>
+            <span data-phone-text>(787) 555-0123</span>
+          </a>
+        </div>
+      </div>
+      <span class="cta-band__mark" aria-hidden="true">치킨</span>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">
+          <a class="logo" href="index.html">eatchizzl<span class="logo__ko" aria-hidden="true">치킨</span></a>
+          <p data-i18n="footer.tagline">Pollo frito coreano en Altamira Reserve, San Juan.</p>
+        </div>
+        <div>
+          <h2 data-i18n="footer.visit">Dirección</h2>
+          <address data-address>Altamira Reserve, San Juan, PR</address>
+          <p><a class="icon-link" href="https://www.google.com/maps/search/?api=1&amp;query=eatchizzl%2C%20Altamira%20Reserve%2C%20San%20Juan%2C%20Puerto%20Rico" data-maps target="_blank" rel="noopener"><span data-i18n="cta.directions">Cómo llegar</span></a></p>
+        </div>
+        <div>
+          <h2 data-i18n="footer.hours">Horario</h2>
+          <ul class="footer-hours" data-hours></ul>
+        </div>
+        <div>
+          <h2 data-i18n="footer.contact">Contacto</h2>
+          <ul>
+            <li><a class="icon-link" href="https://wa.me/17875550123" data-wa target="_blank" rel="noopener"><svg aria-hidden="true"><use href="assets/icons.svg#whatsapp"/></svg>WhatsApp</a></li>
+            <li><a class="icon-link" href="tel:+17875550123" data-tel><svg aria-hidden="true"><use href="assets/icons.svg#phone"/></svg><span data-phone-text>(787) 555-0123</span></a></li>
+            <li><a class="icon-link" href="https://www.instagram.com/eatchizzl/" data-ig target="_blank" rel="noopener"><svg aria-hidden="true"><use href="assets/icons.svg#instagram"/></svg><span data-ig-text>@eatchizzl</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__base">
+        <p>© <span data-year>2026</span> eatchizzl</p>
+        <p data-i18n="footer.made">Hecho en San Juan, Puerto Rico</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cta-bar" data-cta-bar>
+    <a class="btn" href="https://wa.me/17875550123" data-wa target="_blank" rel="noopener">
+      <svg aria-hidden="true"><use href="assets/icons.svg#whatsapp"/></svg>
+      <span data-i18n="cta.reserveShort">Reservar</span>
+    </a>
+    <a class="btn btn--ghost" href="tel:+17875550123" data-tel>
+      <svg aria-hidden="true"><use href="assets/icons.svg#phone"/></svg>
+      <span data-i18n="cta.call">Llamar</span>
+    </a>
+  </div>
+  <a class="wa-float" href="https://wa.me/17875550123" data-wa data-wa-float target="_blank" rel="noopener">
+    <svg aria-hidden="true"><use href="assets/icons.svg#whatsapp"/></svg>
+    <span data-i18n="cta.whatsapp">Reservar por WhatsApp</span>
+  </a>
+</body>
+</html>

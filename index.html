@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title data-i18n="meta.home.title">eatchizzl | Pollo frito coreano en Altamira, San Juan</title>
+  <meta name="description" data-i18n-attr="content:meta.home.desc" content="Pollo frito coreano, frito dos veces y glaseado al momento. Nuevo en Altamira Reserve, San Juan, Puerto Rico. Reserva tu mesa por WhatsApp.">
+  <meta name="theme-color" content="#e2e8df">
+  <link rel="canonical" href="/">
+  <meta property="og:type" content="restaurant">
+  <meta property="og:title" content="eatchizzl | Pollo frito coreano en Altamira, San Juan">
+  <meta property="og:description" content="Frito dos veces. Glaseado al momento. Reserva tu mesa por WhatsApp.">
+  <meta property="og:image" content="assets/images/hero-chicken-lg.webp">
+  <meta property="og:locale" content="es_PR">
+  <meta property="og:locale:alternate" content="en_US">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preload" as="image" href="assets/images/hero-chicken-lg.webp" imagesrcset="assets/images/hero-chicken-sm.webp 700w, assets/images/hero-chicken-lg.webp 1400w" imagesizes="(min-width: 900px) 52vw, 100vw">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "eatchizzl",
+    "description": "Korean fried chicken, double-fried and glazed to order, in Altamira Reserve, San Juan, Puerto Rico.",
+    "servesCuisine": ["Korean", "Korean Fried Chicken"],
+    "priceRange": "$$",
+    "image": "assets/images/hero-chicken-lg.webp",
+    "telephone": "+17875550123",
+    "acceptsReservations": "True",
+    "hasMenu": "menu.html",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Altamira Reserve",
+      "addressLocality": "San Juan",
+      "addressRegion": "PR",
+      "postalCode": "00920",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday"], "opens": "12:00", "closes": "21:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday", "Saturday"], "opens": "12:00", "closes": "22:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "12:00", "closes": "20:00" }
+    ],
+    "sameAs": ["https://www.instagram.com/eatchizzl/"]
+  }
+  </script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="logo" href="index.html" aria-label="eatchizzl, inicio" data-i18n-attr="aria-label:a11y.home">eatchizzl<span class="logo__ko" aria-hidden="true">치킨</span></a>
+      <nav class="nav" aria-label="Principal" data-i18n-attr="aria-label:a11y.nav">
+        <ul>
+          <li><a href="menu.html" data-i18n="nav.menu">Menú</a></li>
+          <li><a href="nosotros.html" data-i18n="nav.story">Nosotros</a></li>
+          <li><a href="reservar.html" data-i18n="nav.visit">Visítanos</a></li>
+        </ul>
+      </nav>
+      <button class="lang-toggle" type="button" data-lang-toggle aria-label="Switch to English">
+        <span data-lang="es">ES</span><span class="lang-toggle__sep" aria-hidden="true">/</span><span data-lang="en">EN</span>
+      </button>
+      <a class="btn btn--small header-cta" href="reservar.html" data-i18n="cta.reserve">Reservar mesa</a>
+      <button class="menu-btn" type="button" data-menu-open aria-label="Abrir menú" data-i18n-attr="aria-label:a11y.openMenu" aria-expanded="false" aria-controls="mobile-nav">
+        <svg aria-hidden="true"><use href="assets/icons.svg#menu"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobile-nav" role="dialog" aria-modal="true" aria-label="Menú" data-i18n-attr="aria-label:nav.menu">
+    <div class="mobile-nav__top">
+      <a class="logo" href="index.html">eatchizzl<span class="logo__ko" aria-hidden="true">치킨</span></a>
+      <button class="menu-btn" type="button" data-menu-close aria-label="Cerrar menú" data-i18n-attr="aria-label:a11y.closeMenu">
+        <svg aria-hidden="true"><use href="assets/icons.svg#close"/></svg>
+      </button>
+    </div>
+    <ul>
+      <li><a href="index.html" aria-current="page" data-i18n="nav.home">Inicio</a></li>
+      <li><a href="menu.html" data-i18n="nav.menu">Menú</a></li>
+      <li><a href="nosotros.html" data-i18n="nav.story">Nosotros</a></li>
+      <li><a href="reservar.html" data-i18n="nav.visit">Visítanos</a></li>
+    </ul>
+    <div class="mobile-nav__foot">
+      <a class="btn" href="reservar.html" data-i18n="cta.reserve">Reservar mesa</a>
+      <p data-address>Altamira Reserve, San Juan, PR</p>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div class="hero__media">
+          <img class="hero__plate"
+               src="assets/images/hero-chicken-lg.webp"
+               srcset="assets/images/hero-chicken-sm.webp 700w, assets/images/hero-chicken-lg.webp 1400w"
+               sizes="(min-width: 900px) 52vw, 100vw"
+               width="1400" height="1750" fetchpriority="high"
+               alt="Pollo frito coreano glaseado con soya y ajo, con ajonjolí y cebollín, en un plato de cerámica verde celadón"
+               data-i18n-attr="alt:img.hero">
+          <span class="hero__hangul" aria-hidden="true">치킨</span>
+        </div>
+        <div class="hero__copy">
+          <p class="badge" data-i18n="home.badge">Nuevo en Altamira Reserve</p>
+          <h1 class="hero__title" data-i18n="home.title">Pollo frito coreano, frito dos veces.</h1>
+          <p class="hero__lede" data-i18n="home.lede">Crujiente por fuera, jugoso por dentro y glaseado al momento. Ven a probarlo en San Juan.</p>
+          <div class="hero__actions">
+            <a class="btn" href="https://wa.me/17875550123" data-wa target="_blank" rel="noopener">
+              <svg aria-hidden="true"><use href="assets/icons.svg#whatsapp"/></svg>
+              <span data-i18n="cta.whatsapp">Reservar por WhatsApp</span>
+            </a>
+            <a class="btn btn--ghost" href="tel:+17875550123" data-tel>
+              <svg aria-hidden="true"><use href="assets/icons.svg#phone"/></svg>
+              <span data-i18n="cta.call">Llamar</span>
+            </a>
+          </div>
+          <p class="hero__note" data-i18n="home.note">Te confirmamos la mesa por WhatsApp.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="flavors-title">
+      <div class="wrap">
+        <div class="section__head">
+          <h2 class="section__title" id="flavors-title" data-i18n="home.flavors.title">Tres glaseados, el mismo crujido.</h2>
+          <p class="section__intro" data-i18n="home.flavors.intro">Cada orden se fríe dos veces y se glasea justo antes de llegar a tu mesa, para que siga crujiente.</p>
+        </div>
+        <ul class="flavors">
+          <li class="flavor">
+            <img class="flavor__photo" src="assets/images/flavor-soy-garlic-sm.webp" width="700" height="700" loading="lazy"
+                 alt="Pollo frito coreano con glaseado de soya y ajo" data-i18n-attr="alt:img.soy">
+            <h3 class="flavor__name"><span data-i18n="flavor.soy.name">Soya y ajo</span> <span class="flavor__ko" lang="ko">간장</span></h3>
+            <p class="flavor__desc" data-i18n="flavor.soy.desc">Salsa de soya, ajo tostado y un toque de jengibre. Salado, dulce y muy aromático.</p>
+            <p class="heat"><span class="heat__dots" aria-hidden="true"><i></i><i></i><i></i></span><span data-i18n="heat.0">No pica</span></p>
+          </li>
+          <li class="flavor">
+            <img class="flavor__photo" src="assets/images/flavor-yangnyeom-sm.webp" width="700" height="700" loading="lazy"
+                 alt="Pollo frito coreano yangnyeom con glaseado rojo de gochujang y maní" data-i18n-attr="alt:img.yangnyeom">
+            <h3 class="flavor__name"><span>Yangnyeom</span> <span class="flavor__ko" lang="ko">양념</span></h3>
+            <p class="flavor__desc" data-i18n="flavor.yangnyeom.desc">Gochujang, miel y ajo. El clásico de Seúl: dulce, pegajoso y con un picor suave.</p>
+            <p class="heat"><span class="heat__dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span><span data-i18n="heat.2">Picor medio</span></p>
+          </li>
+          <li class="flavor">
+            <img class="flavor__photo" src="assets/images/flavor-honey-butter-sm.webp" width="700" height="700" loading="lazy"
+                 alt="Pollo frito coreano con glaseado de mantequilla y miel" data-i18n-attr="alt:img.honey">
+            <h3 class="flavor__name"><span data-i18n="flavor.honey.name">Mantequilla y miel</span> <span class="flavor__ko" lang="ko">허니버터</span></h3>
+            <p class="flavor__desc" data-i18n="flavor.honey.desc">Mantequilla dorada y miel de abeja. Dulce, suave y el favorito de los niños.</p>
+            <p class="heat"><span class="heat__dots" aria-hidden="true"><i></i><i></i><i></i></span><span data-i18n="heat.0">No pica</span></p>
+          </li>
+        </ul>
+        <p class="flavors__more"><a class="link" href="menu.html" data-i18n="home.flavors.more">Ver el menú completo</a></p>
+      </div>
+    </section>
+
+    <section class="section craft" aria-label="Cómo lo hacemos" data-i18n-attr="aria-label:home.craft.label">
+      <div class="wrap">
+        <p class="craft__line">
+          <span data-i18n="home.craft.1">Marinado por 24 horas.</span>
+          <span data-i18n="home.craft.2">Frito dos veces.</span>
+          <span data-i18n="home.craft.3">Glaseado al momento.</span>
+        </p>
+        <p class="craft__foot"><a class="link" href="nosotros.html" data-i18n="home.craft.more">Cómo lo hacemos</a></p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="visit-title">
+      <div class="wrap visit">
+        <img class="visit__photo" src="assets/images/interior-sm.webp"
+             srcset="assets/images/interior-sm.webp 700w, assets/images/interior-lg.webp 1400w"
+             sizes="(min-width: 900px) 55vw, 100vw" width="1400" height="1050" loading="lazy"
+             alt="Comedor de eatchizzl con mesas de roble claro y paredes verde salvia" data-i18n-attr="alt:img.interior">
+        <div>
+          <h2 class="visit__title" id="visit-title" data-i18n="visit.title">Te esperamos en Altamira.</h2>
+          <address class="visit__address" data-address>Altamira Reserve, San Juan, PR</address>
+          <ul class="hours" data-hours aria-label="Horario" data-i18n-attr="aria-label:visit.hours"></ul>
+          <div class="visit__actions">
+            <a class="btn" href="reservar.html" data-i18n="cta.reserve">Reservar mesa</a>
+            <a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&amp;query=eatchizzl%2C%20Altamira%20Reserve%2C%20San%20Juan%2C%20Puerto%20Rico" data-maps target="_blank" rel="noopener">
+              <svg aria-hidden="true"><use href="assets/icons.svg#pin"/></svg>
+              <span data-i18n="cta.directions">Cómo llegar</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="wrap cta-band__inner">
+        <h2 class="cta-band__title" id="cta-title" data-i18n="band.title">Tu mesa ya está esperando.</h2>
+        <p class="cta-band__text" data-i18n="band.text">Escríbenos por WhatsApp con el día, la hora y cuántos son. Te confirmamos enseguida.</p>
+        <div class="cta-band__actions">
+          <a class="btn btn--light" href="https://wa.me/17875550123" data-wa target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="assets/icons.svg#whatsapp"/></svg>
+            <span data-i18n="cta.whatsapp">Reservar por WhatsApp</span>
+          </a>
+          <a class="btn btn--ghost-light" href="tel:+17875550123" data-tel>
+            <svg aria-hidden="true"><use href="assets/icons.svg#phone"/></svg>
+            <span data-phone-text>(787) 555-0123</span>
+          </a>
+        </div>
+      </div>
+      <span class="cta-band__mark" aria-hidden="true">치킨</span>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">
+          <a class="logo" href="index.html">eatchizzl<span class="logo__ko" aria-hidden="true">치킨</span></a>
+          <p data-i18n="footer.tagline">Pollo frito coreano en Altamira Reserve, San Juan.</p>
+        </div>
+        <div>
+          <h2 data-i18n="footer.visit">Dirección</h2>
+          <address data-address>Altamira Reserve, San Juan, PR</address>
+          <p><a class="icon-link" href="https://www.google.com/maps/search/?api=1&amp;query=eatchizzl%2C%20Altamira%20Reserve%2C%20San%20Juan%2C%20Puerto%20Rico" data-maps target="_blank" rel="noopener"><span data-i18n="cta.directions">Cómo llegar</span></a></p>
+        </div>
+        <div>
+          <h2 data-i18n="footer.hours">Horario</h2>
+          <ul class="footer-hours" data-hours></ul>
+        </div>
+        <div>
+          <h2 data-i18n="footer.contact">Contacto</h2>
+          <ul>
+            <li><a class="icon-link" href="https://wa.me/17875550123" data-wa target="_blank" rel="noopener"><svg aria-hidden="true"><use href="assets/icons.svg#whatsapp"/></svg>WhatsApp</a></li>
+            <li><a class="icon-link" href="tel:+17875550123" data-tel><svg aria-hidden="true"><use href="assets/icons.svg#phone"/></svg><span data-phone-text>(787) 555-0123</span></a></li>
+            <li><a class="icon-link" href="https://www.instagram.com/eatchizzl/" data-ig target="_blank" rel="noopener"><svg aria-hidden="true"><use href="assets/icons.svg#instagram"/></svg><span data-ig-text>@eatchizzl</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__base">
+        <p>© <span data-year>2026</span> eatchizzl</p>
+        <p data-i18n="footer.made">Hecho en San Juan, Puerto Rico</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cta-bar" data-cta-bar>
+    <a class="btn" href="https://wa.me/17875550123" data-wa target="_blank" rel="noopener">
+      <svg aria-hidden="true"><use href="assets/icons.svg#whatsapp"/></svg>
+      <span data-i18n="cta.reserveShort">Reservar</span>
+    </a>
+    <a class="btn btn--ghost" href="tel:+17875550123" data-tel>
+      <svg aria-hidden="true"><use href="assets/icons.svg#phone"/></svg>
+      <span data-i18n="cta.call">Llamar</span>
+    </a>
+  </div>
+  <a class="wa-float" href="https://wa.me/17875550123" data-wa data-wa-float target="_blank" rel="noopener">
+    <svg aria-hidden="true"><use href="assets/icons.svg#whatsapp"/></svg>
+    <span data-i18n="cta.whatsapp">Reservar por WhatsApp</span>
+  </a>
+</body>
+</html>

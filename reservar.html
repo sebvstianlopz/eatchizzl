@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title data-i18n="meta.reserve.title">eatchizzl | Reserva tu mesa por WhatsApp</title>
+  <meta name="description" data-i18n-attr="content:meta.reserve.desc" content="Reserva tu mesa en eatchizzl, Altamira Reserve, San Juan. Elige el día y la hora y te confirmamos por WhatsApp.">
+  <meta name="theme-color" content="#e2e8df">
+  <link rel="canonical" href="reservar.html">
+  <meta property="og:type" content="restaurant">
+  <meta property="og:title" content="eatchizzl | Reserva tu mesa por WhatsApp">
+  <meta property="og:description" content="Reserva tu mesa en eatchizzl, Altamira Reserve, San Juan. Elige el día y la hora y te confirmamos por WhatsApp.">
+  <meta property="og:image" content="assets/images/interior-lg.webp">
+  <meta property="og:locale" content="es_PR">
+  <meta property="og:locale:alternate" content="en_US">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body data-page="reservar">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="logo" href="index.html" aria-label="eatchizzl, inicio" data-i18n-attr="aria-label:a11y.home">eatchizzl<span class="logo__ko" aria-hidden="true">치킨</span></a>
+      <nav class="nav" aria-label="Principal" data-i18n-attr="aria-label:a11y.nav">
+        <ul>
+          <li><a href="menu.html" data-i18n="nav.menu">Menú</a></li>
+          <li><a href="nosotros.html" data-i18n="nav.story">Nosotros</a></li>
+          <li><a href="reservar.html" aria-current="page" data-i18n="nav.visit">Visítanos</a></li>
+        </ul>
+      </nav>
+      <button class="lang-toggle" type="button" data-lang-toggle aria-label="Switch to English">
+        <span data-lang="es">ES</span><span class="lang-toggle__sep" aria-hidden="true">/</span><span data-lang="en">EN</span>
+      </button>
+      <a class="btn btn--small header-cta" href="#reservation-form" data-i18n="cta.reserve">Reservar mesa</a>
+      <button class="menu-btn" type="button" data-menu-open aria-label="Abrir menú" data-i18n-attr="aria-label:a11y.openMenu" aria-expanded="false" aria-controls="mobile-nav">
+        <svg aria-hidden="true"><use href="assets/icons.svg#menu"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobile-nav" role="dialog" aria-modal="true" aria-label="Menú" data-i18n-attr="aria-label:nav.menu">
+    <div class="mobile-nav__top">
+      <a class="logo" href="index.html">eatchizzl<span class="logo__ko" aria-hidden="true">치킨</span></a>
+      <button class="menu-btn" type="button" data-menu-close aria-label="Cerrar menú" data-i18n-attr="aria-label:a11y.closeMenu">
+        <svg aria-hidden="true"><use href="assets/icons.svg#close"/></svg>
+      </button>
+    </div>
+    <ul>
+      <li><a href="index.html" data-i18n="nav.home">Inicio</a></li>
+      <li><a href="menu.html" data-i18n="nav.menu">Menú</a></li>
+      <li><a href="nosotros.html" data-i18n="nav.story">Nosotros</a></li>
+      <li><a href="reservar.html" aria-current="page" data-i18n="nav.visit">Visítanos</a></li>
+    </ul>
+    <div class="mobile-nav__foot">
+      <a class="btn" href="#reservation-form" data-i18n="cta.reserve">Reservar mesa</a>
+      <p data-address>Altamira Reserve, San Juan, PR</p>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="page-intro">
+      <div class="wrap">
+        <h1 class="page-intro__title" data-i18n="reserve.title">Reserva tu mesa</h1>
+        <p class="page-intro__text" data-i18n="reserve.intro">Completa los datos y se abrirá WhatsApp con tu mensaje listo. Solo tienes que enviarlo y te confirmamos.</p>
+      </div>
+    </section>
+
+    <div class="wrap reserve">
+      <form class="form" id="reservation-form" novalidate>
+        <div class="field">
+          <label for="r-name" data-i18n="form.name">Nombre</label>
+          <input id="r-name" name="name" type="text" autocomplete="name" required aria-describedby="r-name-error">
+          <p class="field__error" id="r-name-error" aria-live="polite"></p>
+        </div>
+        <div class="form__row form__row--2">
+          <div class="field">
+            <label for="r-date" data-i18n="form.date">Fecha</label>
+            <input id="r-date" name="date" type="date" required aria-describedby="r-date-error">
+            <p class="field__error" id="r-date-error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="r-time" data-i18n="form.time">Hora</label>
+            <select id="r-time" name="time" required disabled aria-describedby="r-time-error">
+              <option value="" data-i18n="form.timeFirst">Primero elige la fecha</option>
+            </select>
+            <p class="field__error" id="r-time-error" aria-live="polite"></p>
+          </div>
+        </div>
+        <div class="field">
+          <label for="r-guests" data-i18n="form.guests">Personas</label>
+          <select id="r-guests" name="guests" required aria-describedby="r-guests-error"></select>
+          <p class="field__error" id="r-guests-error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="r-notes"><span data-i18n="form.notes">Notas</span> <span class="field__opt" data-i18n="form.optional">(opcional)</span></label>
+          <textarea id="r-notes" name="notes" rows="3" placeholder="Cumpleaños, alergias, silla para bebé…" data-i18n-attr="placeholder:form.notesPh"></textarea>
+        </div>
+        <button class="btn form__submit" type="submit">
+          <svg aria-hidden="true"><use href="assets/icons.svg#whatsapp"/></svg>
+          <span data-i18n="form.submit">Continuar en WhatsApp</span>
+        </button>
+        <p class="form__hint"><span data-i18n="form.callHint">¿Prefieres llamar?</span> <a class="link" href="tel:+17875550123" data-tel><span data-phone-text>(787) 555-0123</span></a></p>
+        <div class="form__status" role="status" data-form-status></div>
+        <noscript><p class="form__status is-visible">Para reservar, escríbenos por WhatsApp al <a class="link" href="https://wa.me/17875550123">(787) 555-0123</a>.</p></noscript>
+      </form>
+
+      <aside class="reserve-aside" aria-label="Cómo llegar y horario" data-i18n-attr="aria-label:reserve.aside">
+        <img class="reserve-aside__photo" src="assets/images/hero-chicken-sm.webp" width="700" height="875" loading="lazy"
+             alt="Pollo frito coreano glaseado con soya y ajo, con ajonjolí y cebollín, en un plato de cerámica verde celadón" data-i18n-attr="alt:img.hero">
+        <div class="reserve-aside__block">
+          <h2 data-i18n="visit.title">Te esperamos en Altamira.</h2>
+          <address class="visit__address" data-address>Altamira Reserve, San Juan, PR</address>
+          <div class="visit__actions">
+            <a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&amp;query=eatchizzl%2C%20Altamira%20Reserve%2C%20San%20Juan%2C%20Puerto%20Rico" data-maps target="_blank" rel="noopener">
+              <svg aria-hidden="true"><use href="assets/icons.svg#pin"/></svg>
+              <span data-i18n="cta.directions">Cómo llegar</span>
+            </a>
+            <a class="btn btn--ghost" href="tel:+17875550123" data-tel>
+              <svg aria-hidden="true"><use href="assets/icons.svg#phone"/></svg>
+              <span data-i18n="cta.call">Llamar</span>
+            </a>
+          </div>
+        </div>
+        <div class="reserve-aside__block">
+          <h2 data-i18n="visit.hours">Horario</h2>
+          <ul class="hours" data-hours></ul>
+          <p data-i18n="reserve.walkin">También puedes venir sin reserva. Si hay mesa, es tuya.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">
+          <a class="logo" href="index.html">eatchizzl<span class="logo__ko" aria-hidden="true">치킨</span></a>
+          <p data-i18n="footer.tagline">Pollo frito coreano en Altamira Reserve, San Juan.</p>
+        </div>
+        <div>
+          <h2 data-i18n="footer.visit">Dirección</h2>
+          <address data-address>Altamira Reserve, San Juan, PR</address>
+          <p><a class="icon-link" href="https://www.google.com/maps/search/?api=1&amp;query=eatchizzl%2C%20Altamira%20Reserve%2C%20San%20Juan%2C%20Puerto%20Rico" data-maps target="_blank" rel="noopener"><span data-i18n="cta.directions">Cómo llegar</span></a></p>
+        </div>
+        <div>
+          <h2 data-i18n="footer.hours">Horario</h2>
+          <ul class="footer-hours" data-hours></ul>
+        </div>
+        <div>
+          <h2 data-i18n="footer.contact">Contacto</h2>
+          <ul>
+            <li><a class="icon-link" href="https://wa.me/17875550123" data-wa target="_blank" rel="noopener"><svg aria-hidden="true"><use href="assets/icons.svg#whatsapp"/></svg>WhatsApp</a></li>
+            <li><a class="icon-link" href="tel:+17875550123" data-tel><svg aria-hidden="true"><use href="assets/icons.svg#phone"/></svg><span data-phone-text>(787) 555-0123</span></a></li>
+            <li><a class="icon-link" href="https://www.instagram.com/eatchizzl/" data-ig target="_blank" rel="noopener"><svg aria-hidden="true"><use href="assets/icons.svg#instagram"/></svg><span data-ig-text>@eatchizzl</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__base">
+        <p>© <span data-year>2026</span> eatchizzl</p>
+        <p data-i18n="footer.made">Hecho en San Juan, Puerto Rico</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cta-bar" data-cta-bar>
+    <a class="btn" href="https://wa.me/17875550123" data-wa target="_blank" rel="noopener">
+      <svg aria-hidden="true"><use href="assets/icons.svg#whatsapp"/></svg>
+      <span data-i18n="cta.reserveShort">Reservar</span>
+    </a>
+    <a class="btn btn--ghost" href="tel:+17875550123" data-tel>
+      <svg aria-hidden="true"><use href="assets/icons.svg#phone"/></svg>
+      <span data-i18n="cta.call">Llamar</span>
+    </a>
+  </div>
+  <a class="wa-float" href="https://wa.me/17875550123" data-wa data-wa-float target="_blank" rel="noopener">
+    <svg aria-hidden="true"><use href="assets/icons.svg#whatsapp"/></svg>
+    <span data-i18n="cta.whatsapp">Reservar por WhatsApp</span>
+  </a>
+</body>
+</html>

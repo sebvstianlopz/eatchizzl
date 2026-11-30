@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title data-i18n="meta.menu.title">eatchizzl | Menú de pollo frito coreano</title>
+  <meta name="description" data-i18n-attr="content:meta.menu.desc" content="Alitas, muslo sin hueso y pollo entero, frito dos veces con glaseados de soya y ajo, yangnyeom y mantequilla y miel. Altamira Reserve, San Juan.">
+  <meta name="theme-color" content="#e2e8df">
+  <link rel="canonical" href="menu.html">
+  <meta property="og:type" content="restaurant">
+  <meta property="og:title" content="eatchizzl | Menú de pollo frito coreano">
+  <meta property="og:description" content="Alitas, muslo sin hueso y pollo entero, frito dos veces con glaseados de soya y ajo, yangnyeom y mantequilla y miel. Altamira Reserve, San Juan.">
+  <meta property="og:image" content="assets/images/chimaek-lg.webp">
+  <meta property="og:locale" content="es_PR">
+  <meta property="og:locale:alternate" content="en_US">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body data-page="menu">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="logo" href="index.html" aria-label="eatchizzl, inicio" data-i18n-attr="aria-label:a11y.home">eatchizzl<span class="logo__ko" aria-hidden="true">치킨</span></a>
+      <nav class="nav" aria-label="Principal" data-i18n-attr="aria-label:a11y.nav">
+        <ul>
+          <li><a href="menu.html" aria-current="page" data-i18n="nav.menu">Menú</a></li>
+          <li><a href="nosotros.html" data-i18n="nav.story">Nosotros</a></li>
+          <li><a href="reservar.html" data-i18n="nav.visit">Visítanos</a></li>
+        </ul>
+      </nav>
+      <button class="lang-toggle" type="button" data-lang-toggle aria-label="Switch to English">
+        <span data-lang="es">ES</span><span class="lang-toggle__sep" aria-hidden="true">/</span><span data-lang="en">EN</span>
+      </button>
+      <a class="btn btn--small header-cta" href="reservar.html" data-i18n="cta.reserve">Reservar mesa</a>
+      <button class="menu-btn" type="button" data-menu-open aria-label="Abrir menú" data-i18n-attr="aria-label:a11y.openMenu" aria-expanded="false" aria-controls="mobile-nav">
+        <svg aria-hidden="true"><use href="assets/icons.svg#menu"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobile-nav" role="dialog" aria-modal="true" aria-label="Menú" data-i18n-attr="aria-label:nav.menu">
+    <div class="mobile-nav__top">
+      <a class="logo" href="index.html">eatchizzl<span class="logo__ko" aria-hidden="true">치킨</span></a>
+      <button class="menu-btn" type="button" data-menu-close aria-label="Cerrar menú" data-i18n-attr="aria-label:a11y.closeMenu">
+        <svg aria-hidden="true"><use href="assets/icons.svg#close"/></svg>
+      </button>
+    </div>
+    <ul>
+      <li><a href="index.html" data-i18n="nav.home">Inicio</a></li>
+      <li><a href="menu.html" aria-current="page" data-i18n="nav.menu">Menú</a></li>
+      <li><a href="nosotros.html" data-i18n="nav.story">Nosotros</a></li>
+      <li><a href="reservar.html" data-i18n="nav.visit">Visítanos</a></li>
+    </ul>
+    <div class="mobile-nav__foot">
+      <a class="btn" href="reservar.html" data-i18n="cta.reserve">Reservar mesa</a>
+      <p data-address>Altamira Reserve, San Juan, PR</p>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="page-intro">
+      <div class="wrap">
+        <h1 class="page-intro__title" data-i18n="menu.title">El menú</h1>
+        <p class="page-intro__text" data-i18n="menu.intro">Un menú corto, para hacer cada cosa bien. Todo el pollo se fríe dos veces y se glasea al momento.</p>
+      </div>
+    </section>
+
+    <section class="section--tight" aria-labelledby="chicken-title">
+      <div class="wrap menu-feature">
+        <img class="menu-feature__photo" src="assets/images/chimaek-sm.webp"
+             srcset="assets/images/chimaek-sm.webp 700w, assets/images/chimaek-lg.webp 1400w"
+             sizes="(min-width: 900px) 45vw, 100vw" width="1400" height="1750" loading="lazy"
+             alt="Pollo frito coreano junto a una cerveza fría" data-i18n-attr="alt:img.chimaek">
+        <div>
+          <div class="menu-group">
+            <h2 class="menu-group__title" id="chicken-title" data-i18n="menu.chicken.title">Pollo frito</h2>
+            <p class="menu-group__note" data-i18n="menu.chicken.note">Elige el corte y el tamaño, luego tu glaseado. Puedes pedir mitad y mitad.</p>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item__row"><h3 class="menu-item__name"><span data-i18n="menu.item.wings">Alitas</span><span class="menu-item__ko" lang="ko">윙</span></h3><span class="menu-item__price">$13 / $19</span></div>
+                <p class="menu-item__desc" data-i18n="menu.item.wings.desc">8 o 12 piezas.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__row"><h3 class="menu-item__name"><span data-i18n="menu.item.boneless">Muslo sin hueso</span><span class="menu-item__ko" lang="ko">순살</span></h3><span class="menu-item__price">$14 / $21</span></div>
+                <p class="menu-item__desc" data-i18n="menu.item.boneless.desc">Trozos de muslo jugosos. Media orden u orden completa.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__row"><h3 class="menu-item__name"><span data-i18n="menu.item.whole">Pollo entero</span><span class="menu-item__ko" lang="ko">한 마리</span></h3><span class="menu-item__price">$29</span></div>
+                <p class="menu-item__desc" data-i18n="menu.item.whole.desc">Un pollo completo en piezas, con hueso. Para compartir entre 2 o 3.</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="menu-group">
+            <h2 class="menu-group__title" data-i18n="menu.glazes.title">Glaseados</h2>
+            <ul class="sauce-list">
+              <li class="sauce">
+                <h3 class="sauce__name" data-i18n="menu.glaze.original">Original</h3>
+                <p class="sauce__desc" data-i18n="menu.glaze.original.desc">Sin glaseado, solo el crujido. Con sal de ajo.</p>
+                <p class="heat"><span class="heat__dots" aria-hidden="true"><i></i><i></i><i></i></span><span data-i18n="heat.0">No pica</span></p>
+              </li>
+              <li class="sauce">
+                <h3 class="sauce__name" data-i18n="flavor.soy.name">Soya y ajo</h3>
+                <p class="sauce__desc" data-i18n="menu.glaze.soy.desc">Soya, ajo tostado y jengibre.</p>
+                <p class="heat"><span class="heat__dots" aria-hidden="true"><i></i><i></i><i></i></span><span data-i18n="heat.0">No pica</span></p>
+              </li>
+              <li class="sauce">
+                <h3 class="sauce__name">Yangnyeom</h3>
+                <p class="sauce__desc" data-i18n="menu.glaze.yangnyeom.desc">Gochujang, miel y maní.</p>
+                <p class="heat"><span class="heat__dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span><span data-i18n="heat.2">Picor medio</span></p>
+              </li>
+              <li class="sauce">
+                <h3 class="sauce__name" data-i18n="flavor.honey.name">Mantequilla y miel</h3>
+                <p class="sauce__desc" data-i18n="menu.glaze.honey.desc">Mantequilla dorada y miel de abeja.</p>
+                <p class="heat"><span class="heat__dots" aria-hidden="true"><i></i><i></i><i></i></span><span data-i18n="heat.0">No pica</span></p>
+              </li>
+              <li class="sauce">
+                <h3 class="sauce__name" data-i18n="menu.glaze.fire">Gochu fuego</h3>
+                <p class="sauce__desc" data-i18n="menu.glaze.fire.desc">Gochugaru y chile. Para quien busca picor de verdad.</p>
+                <p class="heat"><span class="heat__dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></span><span data-i18n="heat.3">Muy picante</span></p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Acompañantes y bebidas" data-i18n-attr="aria-label:menu.more.label">
+      <div class="wrap">
+        <div class="menu-split">
+          <div class="menu-group">
+            <h2 class="menu-group__title" data-i18n="menu.sides.title">Acompañantes</h2>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item__row"><h3 class="menu-item__name"><span data-i18n="menu.item.mu">Rábano encurtido</span><span class="menu-item__ko" lang="ko">치킨무</span></h3><span class="menu-item__price">$3</span></div>
+                <p class="menu-item__desc" data-i18n="menu.item.mu.desc">Cubos de rábano dulce y ácido. El compañero clásico del pollo.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__row"><h3 class="menu-item__name" data-i18n="menu.item.fries">Papas fritas sazonadas</h3><span class="menu-item__price">$5</span></div>
+                <p class="menu-item__desc" data-i18n="menu.item.fries.desc">Con sal de ajo y alga nori.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__row"><h3 class="menu-item__name"><span>Tteokbokki</span><span class="menu-item__ko" lang="ko">떡볶이</span></h3><span class="menu-item__price">$9</span></div>
+                <p class="menu-item__desc" data-i18n="menu.item.tteok.desc">Pasteles de arroz en salsa de gochujang.</p>
+                <p class="heat"><span class="heat__dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span><span data-i18n="heat.2">Picor medio</span></p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__row"><h3 class="menu-item__name" data-i18n="menu.item.slaw">Ensalada de repollo</h3><span class="menu-item__price">$4</span></div>
+                <p class="menu-item__desc" data-i18n="menu.item.slaw.desc">Repollo fresco con aderezo de sésamo.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__row"><h3 class="menu-item__name" data-i18n="menu.item.rice">Arroz blanco</h3><span class="menu-item__price">$3</span></div>
+              </li>
+            </ul>
+          </div>
+          <div class="menu-group">
+            <h2 class="menu-group__title" data-i18n="menu.drinks.title">Bebidas</h2>
+            <p class="menu-group__note" data-i18n="menu.drinks.note">En Corea, el pollo frito se acompaña con cerveza fría. Se llama chimaek.</p>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item__row"><h3 class="menu-item__name" data-i18n="menu.item.beer">Cerveza fría</h3><span class="menu-item__price">$5</span></div>
+                <p class="menu-item__desc" data-i18n="menu.item.beer.desc">Local o coreana.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__row"><h3 class="menu-item__name"><span>Soju</span><span class="menu-item__ko" lang="ko">소주</span></h3><span class="menu-item__price">$14</span></div>
+                <p class="menu-item__desc" data-i18n="menu.item.soju.desc">Botella. Original o de frutas.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__row"><h3 class="menu-item__name" data-i18n="menu.item.soda">Refrescos coreanos</h3><span class="menu-item__price">$3.50</span></div>
+                <p class="menu-item__desc" data-i18n="menu.item.soda.desc">Melón, durazno o uva.</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__row"><h3 class="menu-item__name" data-i18n="menu.item.tea">Té de cebada frío</h3><span class="menu-item__price">$3</span></div>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="menu-photo-row">
+          <img src="assets/images/sides-sm.webp" srcset="assets/images/sides-sm.webp 700w, assets/images/sides-lg.webp 1400w"
+               sizes="(min-width: 720px) 58vw, 100vw" width="1400" height="1050" loading="lazy"
+               alt="Rábano encurtido, papas fritas y ensalada de repollo" data-i18n-attr="alt:img.sides">
+          <img src="assets/images/flavor-yangnyeom-sm.webp" width="700" height="700" loading="lazy"
+               alt="Pollo frito coreano yangnyeom con glaseado rojo de gochujang y maní" data-i18n-attr="alt:img.yangnyeom">
+        </div>
+        <p class="fine-print" data-i18n="menu.fine">Precios en dólares, sujetos a cambio. Si tienes alguna alergia, dínoslo al reservar o al pedir.</p>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="wrap cta-band__inner">
+        <h2 class="cta-band__title" id="cta-title" data-i18n="band.title">Tu mesa ya está esperando.</h2>
+        <p class="cta-band__text" data-i18n="band.text">Escríbenos por WhatsApp con el día, la hora y cuántos son. Te confirmamos enseguida.</p>
+        <div class="cta-band__actions">
+          <a class="btn btn--light" href="https://wa.me/17875550123" data-wa target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="assets/icons.svg#whatsapp"/></svg>
+            <span data-i18n="cta.whatsapp">Reservar por WhatsApp</span>
+          </a>
+          <a class="btn btn--ghost-light" href="tel:+17875550123" data-tel>
+            <svg aria-hidden="true"><use href="assets/icons.svg#phone"/></svg>
+            <span data-phone-text>(787) 555-0123</span>
+          </a>
+        </div>
+      </div>
+      <span class="cta-band__mark" aria-hidden="true">치킨</span>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">
+          <a class="logo" href="index.html">eatchizzl<span class="logo__ko" aria-hidden="true">치킨</span></a>
+          <p data-i18n="footer.tagline">Pollo frito coreano en Altamira Reserve, San Juan.</p>
+        </div>
+        <div>
+          <h2 data-i18n="footer.visit">Dirección</h2>
+          <address data-address>Altamira Reserve, San Juan, PR</address>
+          <p><a class="icon-link" href="https://www.google.com/maps/search/?api=1&amp;query=eatchizzl%2C%20Altamira%20Reserve%2C%20San%20Juan%2C%20Puerto%20Rico" data-maps target="_blank" rel="noopener"><span data-i18n="cta.directions">Cómo llegar</span></a></p>
+        </div>
+        <div>
+          <h2 data-i18n="footer.hours">Horario</h2>
+          <ul class="footer-hours" data-hours></ul>
+        </div>
+        <div>
+          <h2 data-i18n="footer.contact">Contacto</h2>
+          <ul>
+            <li><a class="icon-link" href="https://wa.me/17875550123" data-wa target="_blank" rel="noopener"><svg aria-hidden="true"><use href="assets/icons.svg#whatsapp"/></svg>WhatsApp</a></li>
+            <li><a class="icon-link" href="tel:+17875550123" data-tel><svg aria-hidden="true"><use href="assets/icons.svg#phone"/></svg><span data-phone-text>(787) 555-0123</span></a></li>
+            <li><a class="icon-link" href="https://www.instagram.com/eatchizzl/" data-ig target="_blank" rel="noopener"><svg aria-hidden="true"><use href="assets/icons.svg#instagram"/></svg><span data-ig-text>@eatchizzl</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__base">
+        <p>© <span data-year>2026</span> eatchizzl</p>
+        <p data-i18n="footer.made">Hecho en San Juan, Puerto Rico</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cta-bar" data-cta-bar>
+    <a class="btn" href="https://wa.me/17875550123" data-wa target="_blank" rel="noopener">
+      <svg aria-hidden="true"><use href="assets/icons.svg#whatsapp"/></svg>
+      <span data-i18n="cta.reserveShort">Reservar</span>
+    </a>
+    <a class="btn btn--ghost" href="tel:+17875550123" data-tel>
+      <svg aria-hidden="true"><use href="assets/icons.svg#phone"/></svg>
+      <span data-i18n="cta.call">Llamar</span>
+    </a>
+  </div>
+  <a class="wa-float" href="https://wa.me/17875550123" data-wa data-wa-float target="_blank" rel="noopener">
+    <svg aria-hidden="true"><use href="assets/icons.svg#whatsapp"/></svg>
+    <span data-i18n="cta.whatsapp">Reservar por WhatsApp</span>
+  </a>
+</body>
+</html>
