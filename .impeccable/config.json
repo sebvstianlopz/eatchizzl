@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-30T19:25:45.413Z",
+        "reason": "Claude triage: full-bleed .cta-band insets its text via .wrap gutters (16px phone / 40px desktop) plus clamp(4.5rem..9rem) vertical padding; verified in 390px and 1440px screenshots"
+      }
+    ]
+  }
+}
