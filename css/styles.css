@@ -417,6 +417,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   background-position: calc(100% - 20px) 50%, calc(100% - 15px) 50%;
   background-size: 5px 5px; background-repeat: no-repeat; padding-right: 2.5rem;
 }
+.field select { transition: border-color 0.2s, background-color 0.2s, color 160ms var(--ease-out); }
 .field select:disabled { color: var(--muted-light); }
 .field textarea { min-height: 104px; resize: vertical; }
 .field input:hover, .field select:hover, .field textarea:hover { border-color: var(--line-light); }

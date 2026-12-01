@@ -77,7 +77,7 @@
     </section>
 
     <div class="wrap reserve">
-      <form class="form" id="reservation-form" novalidate>
+      <form class="form" id="reservation-form" novalidate data-reveal="fade" data-delay="250">
         <div class="field">
           <label for="r-name" data-i18n="form.name">Nombre</label>
           <input id="r-name" name="name" type="text" autocomplete="name" required aria-describedby="r-name-error">
@@ -116,9 +116,9 @@
       </form>
 
       <aside class="reserve-aside" aria-label="Cómo llegar y horario" data-i18n-attr="aria-label:reserve.aside">
-        <img class="reserve-aside__photo" src="assets/images/hero-chicken-lg.webp" width="468" height="468" loading="lazy"
+        <img class="reserve-aside__photo" data-reveal="plate" data-delay="350" src="assets/images/hero-chicken-lg.webp" width="468" height="468" loading="lazy"
              alt="Alitas de pollo coreano yangnyeom, glaseadas y con ajonjolí y cebollín" data-i18n-attr="alt:img.hero">
-        <div class="reserve-aside__block">
+        <div class="reserve-aside__block" data-reveal="fade" data-delay="450">
           <h2 data-i18n="visit.title">Te esperamos en Altamira.</h2>
           <address class="visit__address" data-address>Altamira Reserve, San Juan, PR</address>
           <div class="visit__actions">
@@ -132,9 +132,9 @@
             </a>
           </div>
         </div>
-        <div class="reserve-aside__block">
+        <div class="reserve-aside__block" data-reveal="fade" data-delay="450">
           <h2 data-i18n="visit.hours">Horario</h2>
-          <ul class="hours" data-hours></ul>
+          <ul class="hours" data-hours data-reveal="rows" data-delay="500"></ul>
           <p data-i18n="reserve.walkin">También puedes venir sin reserva. Si hay mesa, es tuya.</p>
         </div>
       </aside>

@@ -145,6 +145,12 @@
     html.motion [data-scrub='steps'] .step.is-lit::before { color: var(--chili); transform: none; }
   }
 
+  /* Reservation form feedback: quick, no shake or bounce, since people are typing. */
+  .field__error:not(:empty) { animation: error-in 180ms var(--ease-out); }
+  .form__status.is-visible { animation: status-in 250ms var(--ease-out); }
+  @keyframes error-in { from { opacity: 0; transform: translateY(-4px); } }
+  @keyframes status-in { from { opacity: 0; transform: scale(0.97); } }
+
   /* After an entrance finishes, interactions respond with no leftover delay. */
   html.motion .is-done, html.motion .is-done * { transition-delay: 0s !important; }
 
