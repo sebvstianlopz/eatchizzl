@@ -5,6 +5,7 @@ import { validateReservation, buildReservationMessage, buildWhatsAppUrl } from '
 import { groupHours, timeSlots } from './hours.js';
 import { createAtlas } from './atlas.js';
 import { initReveal } from './reveal.js';
+import { initGlazePhotos } from './menu-photo.js';
 
 let lang = getLang();
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
@@ -234,3 +235,4 @@ setLang(lang);
 atlas?.init();
 // Section motion (entrances + scroll-linked). After setLang so text is final before lines are measured.
 initReveal();
+initGlazePhotos(); // menu page only; no-op elsewhere
