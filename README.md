@@ -28,8 +28,10 @@ Search the project for `TODO`.
 
 ## Photos
 
-`assets/images/` holds **placeholder images**. Replace each one with a real photo under the same
-name, in two widths (WebP).
+`assets/images/` holds the current photos: three from the restaurant (the top-down spread,
+the shared table and the bingsu/dining room) and three temporary photos (yangnyeom wings,
+glazed chicken over rice, crispy chicken). Replace any of them with a better photo under the
+same name, in two widths (WebP). Higher-resolution originals (1400px wide or more) will look sharper.
 
 **Art direction:** moody and cinematic. Dark backgrounds (charcoal, deep red), warm side light,
 visible steam and glossy glaze, a touch of red light. Avoid bright white or busy backgrounds.

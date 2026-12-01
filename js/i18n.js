@@ -156,14 +156,14 @@ export const EN = {
   'atlas.replay': 'Replay',
 
   // Image descriptions
-  'img.hero': 'Glazed Korean fried chicken with sesame, served with tongs',
-  'img.soy': 'Korean fried chicken with a soy garlic glaze',
-  'img.yangnyeom': 'Yangnyeom Korean fried chicken with a red gochujang glaze and peanuts',
-  'img.honey': 'Korean fried chicken with a honey butter glaze',
+  'img.hero': 'Glazed yangnyeom Korean chicken wings with sesame and scallions',
+  'img.soy': 'Korean fried chicken with a soy garlic glaze and sesame',
+  'img.yangnyeom': 'Korean chicken with a red gochujang glaze, sesame and scallions, over rice',
+  'img.honey': 'Golden, crispy Korean fried chicken',
   'img.interior': 'The Chizzl dining room with its neon sign and bingsu on the table',
   'img.chimaek': 'Fried chicken, fries, tteokbokki and beers to share',
   'img.sides': 'Fries, pickled radish and seven dipping sauces',
-  'img.fry': 'A basket of golden chicken being lifted out of the oil',
+  'img.fry': 'Korean fried chicken with the crackly crust of the double fry',
 };
 
 /** Text that JavaScript writes into the page, in both languages. */
