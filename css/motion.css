@@ -108,6 +108,23 @@
   html.motion .is-in .heat__dots i.on { background-color: var(--chili); }
   html.motion .is-in .sauce .heat__dots i.on { background-color: var(--red-on-dark); }
 
+  /* Hours: once the rows are in, today's row gets a single soft red sweep. */
+  html.motion .is-in[data-reveal='rows'] > .is-today { clip-path: inset(0 0 -2px 0); } /* keeps the sweep inside the row, not its divider */
+  html.motion .is-in[data-reveal='rows']:not(.is-done) > .is-today::before {
+    content: ''; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(90deg, transparent, rgb(212 42 32 / 0.18), transparent);
+    transform: translateX(-100%);
+    animation: today-sweep 1100ms var(--ease-in-out) calc(var(--delay, 0ms) + 700ms) both;
+  }
+  @keyframes today-sweep { to { transform: translateX(100%); } }
+
+  /* Flavors: on desktop hover the photo turns a little inside its circle, like turning a plate. */
+  @media (hover: hover) and (pointer: fine) {
+    .flavor .flavor__photo { transition: transform 700ms var(--ease-out); }
+    .flavor:hover .flavor__photo,
+    html.motion .is-in[data-stagger='plate'] > .flavor:hover > img { transform: rotate(4deg); }
+  }
+
   /* After an entrance finishes, interactions respond with no leftover delay. */
   html.motion .is-done, html.motion .is-done * { transition-delay: 0s !important; }
 

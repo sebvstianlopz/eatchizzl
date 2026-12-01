@@ -160,11 +160,11 @@
     <section class="section" aria-labelledby="flavors-title">
       <div class="wrap">
         <div class="section__head">
-          <span class="ko-tag" lang="ko" aria-hidden="true">맛</span>
-          <h2 class="section__title" id="flavors-title" data-i18n="home.flavors.title">Tres glaseados, el mismo crujido.</h2>
-          <p class="section__intro" data-i18n="home.flavors.intro">Cada orden se fríe dos veces y se glasea justo antes de llegar a tu mesa, para que siga crujiente.</p>
+          <span class="ko-tag" lang="ko" aria-hidden="true" data-reveal="fade">맛</span>
+          <h2 class="section__title" id="flavors-title" data-reveal="ink" data-delay="80" data-i18n="home.flavors.title">Tres glaseados, el mismo crujido.</h2>
+          <p class="section__intro" data-reveal="fade" data-delay="220" data-i18n="home.flavors.intro">Cada orden se fríe dos veces y se glasea justo antes de llegar a tu mesa, para que siga crujiente.</p>
         </div>
-        <ul class="flavors">
+        <ul class="flavors" data-reveal="stagger" data-stagger="plate" data-order="0,2,1">
           <li class="flavor">
             <img class="flavor__photo" src="assets/images/flavor-soy-garlic-sm.webp" width="380" height="380" loading="lazy"
                  alt="Pollo frito coreano glaseado con soya y ajo, y ajonjolí" data-i18n-attr="alt:img.soy">
@@ -187,30 +187,32 @@
             <p class="heat"><span class="heat__dots" aria-hidden="true"><i></i><i></i><i></i></span><span data-i18n="heat.0">No pica</span></p>
           </li>
         </ul>
-        <p class="flavors__more"><a class="link" href="menu.html" data-i18n="home.flavors.more">Ver el menú completo</a></p>
+        <p class="flavors__more" data-reveal="fade"><a class="link" href="menu.html" data-i18n="home.flavors.more">Ver el menú completo</a></p>
       </div>
     </section>
 
-    <section class="section craft" aria-label="Cómo lo hacemos" data-i18n-attr="aria-label:home.craft.label">
+    <section class="section craft" data-scrub="craft" aria-label="Cómo lo hacemos" data-i18n-attr="aria-label:home.craft.label">
       <div class="wrap">
         <p class="craft__line">
           <span data-i18n="home.craft.1">Marinado por 24 horas.</span>
           <span data-i18n="home.craft.2">Frito dos veces.</span>
           <span data-i18n="home.craft.3">Glaseado al momento.</span>
         </p>
-        <p class="craft__foot"><a class="link" href="nosotros.html" data-i18n="home.craft.more">Cómo lo hacemos</a></p>
+        <p class="craft__foot" data-reveal="fade"><a class="link" href="nosotros.html" data-i18n="home.craft.more">Cómo lo hacemos</a></p>
       </div>
     </section>
 
     <section class="visit-split" aria-labelledby="visit-title">
-      <img class="visit__photo" src="assets/images/interior-lg.webp"
-           width="649" height="487" loading="lazy"
-           alt="El comedor de Chizzl con su letrero de neón y bingsu en la mesa" data-i18n-attr="alt:img.interior">
+      <div class="reveal-frame visit__media" data-reveal="curtain">
+        <img class="visit__photo" src="assets/images/interior-lg.webp"
+             width="649" height="487" loading="lazy"
+             alt="El comedor de Chizzl con su letrero de neón y bingsu en la mesa" data-i18n-attr="alt:img.interior">
+      </div>
       <div class="visit__panel">
-        <h2 class="visit__title" id="visit-title" data-i18n="visit.title">Te esperamos en Altamira.</h2>
-        <address class="visit__address" data-address>Altamira Reserve, San Juan, PR</address>
-        <ul class="hours" data-hours aria-label="Horario" data-i18n-attr="aria-label:visit.hours"></ul>
-        <div class="visit__actions">
+        <h2 class="visit__title" id="visit-title" data-reveal="ink" data-delay="250" data-i18n="visit.title">Te esperamos en Altamira.</h2>
+        <address class="visit__address" data-reveal="fade" data-delay="380" data-address>Altamira Reserve, San Juan, PR</address>
+        <ul class="hours" data-hours data-reveal="rows" data-delay="450" aria-label="Horario" data-i18n-attr="aria-label:visit.hours"></ul>
+        <div class="visit__actions" data-reveal="fade" data-delay="650">
           <a class="btn" href="reservar.html" data-i18n="cta.reserve">Reservar mesa</a>
           <a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Chizzl%2C%20Altamira%20Reserve%2C%20San%20Juan%2C%20Puerto%20Rico" data-maps target="_blank" rel="noopener">
             <svg aria-hidden="true"><use href="assets/icons.svg#pin"/></svg>
@@ -220,11 +222,11 @@
       </div>
     </section>
 
-    <section class="cta-band" aria-labelledby="cta-title">
+    <section class="cta-band" data-scrub="watermark" aria-labelledby="cta-title">
       <div class="wrap cta-band__inner">
-        <h2 class="cta-band__title" id="cta-title" data-i18n="band.title">Tu mesa ya está esperando.</h2>
-        <p class="cta-band__text" data-i18n="band.text">Escríbenos por WhatsApp con el día, la hora y cuántos son. Te confirmamos enseguida.</p>
-        <div class="cta-band__actions">
+        <h2 class="cta-band__title" id="cta-title" data-reveal="ink" data-i18n="band.title">Tu mesa ya está esperando.</h2>
+        <p class="cta-band__text" data-reveal="fade" data-delay="250" data-i18n="band.text">Escríbenos por WhatsApp con el día, la hora y cuántos son. Te confirmamos enseguida.</p>
+        <div class="cta-band__actions" data-reveal="fade" data-delay="400">
           <a class="btn btn--light" href="https://wa.me/17873794219" data-wa target="_blank" rel="noopener">
             <svg aria-hidden="true"><use href="assets/icons.svg#whatsapp"/></svg>
             <span data-i18n="cta.whatsapp">Reservar por WhatsApp</span>

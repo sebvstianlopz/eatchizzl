@@ -304,6 +304,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .visit-split { display: grid; }
 @media (min-width: 900px) { .visit-split { grid-template-columns: 1.2fr 1fr; min-height: 620px; } }
 .visit__photo { width: 100%; height: 100%; min-height: 320px; object-fit: cover; background: var(--char); }
+.visit__media { min-height: 320px; background: var(--char); }
 .visit__panel { background: var(--celadon); padding: clamp(2.5rem, 6vw, 5rem) clamp(var(--gutter), 5vw, 4.5rem); display: flex; flex-direction: column; justify-content: center; }
 .visit__title { font-size: var(--step-4); }
 .visit__address { margin-top: 1.25rem; font-style: normal; font-size: var(--step-1); line-height: 1.5; }
