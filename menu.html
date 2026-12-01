@@ -2,6 +2,11 @@
 <html lang="es">
 <head>
   <meta charset="utf-8">
+  <script>
+    // Motion is opt-in: entrance states apply only once this class is set, so pages work without JS.
+    document.documentElement.classList.add('motion');
+    setTimeout(function () { document.documentElement.classList.add('motion-failsafe'); }, 4000);
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title data-i18n="meta.menu.title">Chizzl | Menú de pollo frito coreano</title>
   <meta name="description" data-i18n-attr="content:meta.menu.desc" content="Alitas, muslo sin hueso y pollo entero, frito dos veces con glaseados de soya y ajo, yangnyeom y mantequilla y miel. Altamira Reserve, San Juan.">
@@ -18,6 +23,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600&family=Black+Han+Sans&display=swap">
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/motion.css">
   <script type="module" src="js/main.js"></script>
 </head>
 <body data-page="menu">
@@ -65,8 +71,8 @@
   <main id="main">
     <section class="page-intro">
       <div class="wrap">
-        <h1 class="page-intro__title" data-i18n="menu.title">El menú</h1>
-        <p class="page-intro__text" data-i18n="menu.intro">Un menú corto, para hacer cada cosa bien. Todo el pollo se fríe dos veces y se glasea al momento.</p>
+        <h1 class="page-intro__title" data-reveal="ink" data-i18n="menu.title">El menú</h1>
+        <p class="page-intro__text" data-reveal="fade" data-delay="200" data-i18n="menu.intro">Un menú corto, para hacer cada cosa bien. Todo el pollo se fríe dos veces y se glasea al momento.</p>
       </div>
     </section>
 

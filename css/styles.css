@@ -44,6 +44,8 @@
   --header-h: 68px;
   --bar-h: 0px;
   --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);     /* entrances */
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1); /* wipes */
 }
 
 @media (min-width: 768px) {
@@ -471,6 +473,10 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .wa-float.is-hidden { opacity: 0; transform: translateY(16px); pointer-events: none; }
 }
 
+/* Reduced motion: no movement. Colors may still change; entrances become short fades (css/motion.css). */
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  html { scroll-behavior: auto; }
+  .hero__sun, .hero__plate, .hero__hangul, .hero__copy > * { animation: none; }
+  .cta-bar, .wa-float, .mobile-nav { transition: none; }
+  .btn:active { transform: none; }
 }

@@ -2,6 +2,11 @@
 <html lang="es">
 <head>
   <meta charset="utf-8">
+  <script>
+    // Motion is opt-in: entrance states apply only once this class is set, so pages work without JS.
+    document.documentElement.classList.add('motion');
+    setTimeout(function () { document.documentElement.classList.add('motion-failsafe'); }, 4000);
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title data-i18n="meta.story.title">Chizzl | Nuestra historia</title>
   <meta name="description" data-i18n-attr="content:meta.story.desc" content="Pollo frito al estilo de Seúl en Altamira Reserve, San Juan. Marinado 24 horas, frito dos veces y glaseado al momento.">
@@ -18,6 +23,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600&family=Black+Han+Sans&display=swap">
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/motion.css">
   <script type="module" src="js/main.js"></script>
 </head>
 <body data-page="nosotros">
@@ -65,7 +71,7 @@
   <main id="main">
     <section class="page-intro">
       <div class="wrap">
-        <h1 class="page-intro__title" data-i18n="story.title">Pollo frito al estilo de Seúl, en San Juan.</h1>
+        <h1 class="page-intro__title" data-reveal="ink" data-i18n="story.title">Pollo frito al estilo de Seúl, en San Juan.</h1>
       </div>
     </section>
 

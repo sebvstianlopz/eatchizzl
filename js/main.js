@@ -4,6 +4,7 @@ import { applyLang, getLang, saveLang, t } from './i18n.js';
 import { validateReservation, buildReservationMessage, buildWhatsAppUrl } from './reservation.js';
 import { groupHours, timeSlots } from './hours.js';
 import { createAtlas } from './atlas.js';
+import { initReveal } from './reveal.js';
 
 let lang = getLang();
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
@@ -231,3 +232,5 @@ const atlas = atlasSection ? createAtlas(atlasSection, { text: (key) => t(lang, 
 
 setLang(lang);
 atlas?.init();
+// Section motion (entrances + scroll-linked). After setLang so text is final before lines are measured.
+initReveal();

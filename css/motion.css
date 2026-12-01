@@ -1,0 +1,134 @@
+/* ─────────────────────────────────────────────────────────────
+   Section motion. One language, reused everywhere:
+     ink reveal  · poster headlines rise out of a mask, line by line
+     plate       · round food photos land with a slight turn
+     red rising  · red shapes and hangul rise into place
+   States are applied only under html.motion (set by an inline script in <head>),
+   so content is fully visible without JavaScript. js/reveal.js adds .is-in.
+   ───────────────────────────────────────────────────────────── */
+
+/* ── Page-to-page transitions (browsers that support them) ── */
+@view-transition { navigation: auto; }
+.site-header { view-transition-name: site-header; }
+.cta-bar { view-transition-name: cta-bar; }
+.wa-float { view-transition-name: wa-float; }
+::view-transition-old(root) { animation: vt-out 200ms var(--ease-out) both; }
+::view-transition-new(root) { animation: vt-in 320ms var(--ease-out) both; }
+@keyframes vt-out { to { opacity: 0; } }
+@keyframes vt-in { from { opacity: 0; transform: translateY(12px); } }
+
+/* Line wrappers created by reveal.js for ink/lines headings. */
+.ink-line, .lines-line { display: block; }
+.ink-line { overflow: clip; padding-block: 0.12em; margin-block: -0.12em; }
+.ink-line__inner, .lines-line__inner { display: block; }
+
+/* Frames that crop a photo while it settles (curtain and story image). */
+.reveal-frame { display: block; overflow: hidden; }
+.reveal-frame > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Ink: the heading stays hidden until its lines are built, then each line rises. */
+  html.motion [data-reveal='ink']:not(.is-in) { opacity: 0; }
+  html.motion [data-reveal='ink'] .ink-line__inner {
+    transform: translateY(110%);
+    transition: transform 900ms var(--ease-out) calc(var(--delay, 0ms) + var(--line, 0) * 90ms);
+  }
+  html.motion [data-reveal='ink'].is-in .ink-line__inner { transform: none; }
+
+  /* Lines: a quieter version for paragraphs. */
+  html.motion [data-reveal='lines']:not(.is-in) { opacity: 0; }
+  html.motion [data-reveal='lines'] .lines-line__inner {
+    opacity: 0; transform: translateY(8px);
+    transition: opacity 700ms var(--ease-out), transform 700ms var(--ease-out);
+    transition-delay: calc(var(--delay, 0ms) + var(--line, 0) * 80ms);
+  }
+  html.motion [data-reveal='lines'].is-in .lines-line__inner { opacity: 1; transform: none; }
+
+  /* Fade: single elements and staggered groups. */
+  html.motion [data-reveal='fade'],
+  html.motion [data-stagger='fade'] > *,
+  html.motion [data-stagger='plate'] > * > :not(img) {
+    opacity: 0; transform: translateY(16px);
+    transition: opacity 700ms var(--ease-out), transform 700ms var(--ease-out);
+    transition-delay: calc(var(--delay, 0ms) + var(--i, 0) * var(--stagger, 70ms));
+  }
+  html.motion [data-stagger='plate'] > * > :not(img) { transition-delay: calc(var(--delay, 0ms) + var(--i, 0) * 90ms + 160ms); }
+  html.motion .is-in[data-reveal='fade'],
+  html.motion .is-in[data-stagger='fade'] > *,
+  html.motion .is-in[data-stagger='plate'] > * > :not(img) { opacity: 1; transform: none; }
+
+  /* Plate: rise, slight turn, scale, like a plate set on the table. */
+  html.motion [data-reveal='plate'],
+  html.motion [data-stagger='plate'] > * > img {
+    opacity: 0; transform: translateY(24px) rotate(-6deg) scale(0.96);
+    transition: opacity 800ms var(--ease-out), transform 800ms var(--ease-out);
+    transition-delay: calc(var(--delay, 0ms) + var(--i, 0) * 90ms);
+  }
+  html.motion .is-in[data-reveal='plate'],
+  html.motion .is-in[data-stagger='plate'] > * > img { opacity: 1; transform: none; }
+
+  /* Curtain: the frame opens left → right while the photo inside settles. */
+  html.motion [data-reveal='curtain'] {
+    clip-path: inset(0 100% 0 0);
+    transition: clip-path 900ms var(--ease-in-out) var(--delay, 0ms);
+  }
+  html.motion [data-reveal='curtain'] > img {
+    transform: scale(1.08);
+    transition: transform 1300ms var(--ease-out) var(--delay, 0ms);
+  }
+  html.motion .is-in[data-reveal='curtain'] { clip-path: inset(0); }
+  html.motion .is-in[data-reveal='curtain'] > img { transform: none; }
+
+  /* Rows: each divider draws left → right as the row's content fades in. */
+  html.motion [data-reveal='rows'] > * { position: relative; border-bottom-color: transparent; }
+  html.motion [data-reveal='rows'] > *::after {
+    content: ''; position: absolute; left: 0; right: 0; bottom: -1px; height: 1px;
+    background: var(--line-light);
+    transform: scaleX(0); transform-origin: left;
+    transition: transform 600ms var(--ease-out) calc(var(--delay, 0ms) + var(--i, 0) * 50ms);
+  }
+  html.motion [data-reveal='rows'] > * > * {
+    opacity: 0; transform: translateY(6px);
+    transition: opacity 500ms var(--ease-out), transform 500ms var(--ease-out);
+    transition-delay: calc(var(--delay, 0ms) + var(--i, 0) * 50ms + 80ms);
+  }
+  html.motion .is-in[data-reveal='rows'] > *::after { transform: none; }
+  html.motion .is-in[data-reveal='rows'] > * > * { opacity: 1; transform: none; }
+
+  /* Heat dots fill one by one once their group has entered (yangnyeom's red dots pop in). */
+  html.motion [data-reveal] .heat__dots i {
+    opacity: 0; transform: scale(0.6);
+    transition: opacity 260ms var(--ease-out), transform 260ms var(--ease-out), background-color 260ms var(--ease-out);
+    transition-delay: calc(var(--delay, 0ms) + var(--i, 0) * 90ms + 650ms + var(--dot, 0) * 60ms);
+  }
+  html.motion [data-reveal] .heat__dots i.on { background-color: transparent; }
+  html.motion .heat__dots i:nth-child(2) { --dot: 1; }
+  html.motion .heat__dots i:nth-child(3) { --dot: 2; }
+  html.motion .is-in .heat__dots i { opacity: 1; transform: none; }
+  html.motion .is-in .heat__dots i.on { background-color: var(--chili); }
+  html.motion .is-in .sauce .heat__dots i.on { background-color: var(--red-on-dark); }
+
+  /* After an entrance finishes, interactions respond with no leftover delay. */
+  html.motion .is-done, html.motion .is-done * { transition-delay: 0s !important; }
+
+  /* Scroll-linked starting states (js/reveal.js writes the live values). */
+  html.motion [data-scrub='craft'] .craft__line span { opacity: 0.25; }
+  html.motion [data-scrub='watermark'] .cta-band__mark { transform: translateY(20%); will-change: transform; }
+  html.motion [data-scrub='story'] img { transform: scale(1.12); will-change: transform; }
+}
+
+/* Reduced motion: no movement, only short fades; scroll-linked pieces show their final state. */
+@media (prefers-reduced-motion: reduce) {
+  html.motion [data-reveal],
+  html.motion [data-stagger] > *,
+  html.motion [data-reveal='rows'] > * { opacity: 0; transition: opacity 200ms linear; }
+  html.motion .is-in[data-reveal],
+  html.motion .is-in[data-stagger] > *,
+  html.motion .is-in[data-reveal='rows'] > * { opacity: 1; }
+}
+
+/* Failsafe: if the motion script never starts, show everything after a moment. */
+html.motion-failsafe:not(.motion-ready) [data-reveal],
+html.motion-failsafe:not(.motion-ready) [data-reveal] * {
+  opacity: 1 !important; transform: none !important; clip-path: none !important;
+}
