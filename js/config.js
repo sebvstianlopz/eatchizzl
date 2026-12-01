@@ -8,12 +8,12 @@ export const CONFIG = {
   name: 'Chizzl',
 
   // WhatsApp number in international format: country code + number, digits only.
-  // Puerto Rico uses country code 1, so (787) 555-0123 is "17875550123".
-  whatsapp: '17875550123', // TODO: real WhatsApp number
+  // Puerto Rico uses country code 1, so (787) 379-4219 is "17873794219".
+  whatsapp: '17873794219', // Set for now; confirm before launch
 
   // Phone number for "Call us" buttons.
-  phone: '+17875550123', // TODO: real phone number (used in tel: links)
-  phoneDisplay: '(787) 555-0123', // TODO: how the number is shown on the page
+  phone: '+17873794219', // Set for now; confirm before launch (used in tel: links)
+  phoneDisplay: '(787) 379-4219', // How the number is shown on the page
 
   instagram: 'https://www.instagram.com/eatchizzl/', // TODO: confirm handle
   instagramHandle: '@eatchizzl',
