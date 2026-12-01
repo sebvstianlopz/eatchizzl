@@ -77,28 +77,30 @@
 
     <section class="story-hero-band">
       <div class="wrap">
-        <img class="story-hero" src="assets/images/interior-lg.webp"
-             width="649" height="487"
-             alt="El comedor de Chizzl con su letrero de neón y bingsu en la mesa" data-i18n-attr="alt:img.interior">
+        <div class="reveal-frame story-hero-frame" data-scrub="story">
+          <img class="story-hero" src="assets/images/interior-lg.webp"
+               width="649" height="487"
+               alt="El comedor de Chizzl con su letrero de neón y bingsu en la mesa" data-i18n-attr="alt:img.interior">
+        </div>
       </div>
     </section>
 
     <section class="section">
       <div class="wrap story-text">
-        <p data-i18n="story.p1">Chizzl nació de un antojo: el pollo frito que se come en Seúl, crujiente, glaseado y servido con una cerveza fría.</p>
-        <p data-i18n="story.p2">Abrimos en Altamira Reserve con un menú corto y una sola obsesión: que cada pieza llegue a tu mesa tan crujiente como sale de la freidora.</p>
-        <p data-i18n="story.p3">Ven a comer con calma, celebra algo con amigos o pasa a recoger tu orden de camino a casa.</p>
+        <p data-reveal="lines" data-i18n="story.p1">Chizzl nació de un antojo: el pollo frito que se come en Seúl, crujiente, glaseado y servido con una cerveza fría.</p>
+        <p data-reveal="fade" data-delay="150" data-i18n="story.p2">Abrimos en Altamira Reserve con un menú corto y una sola obsesión: que cada pieza llegue a tu mesa tan crujiente como sale de la freidora.</p>
+        <p data-reveal="fade" data-delay="250" data-i18n="story.p3">Ven a comer con calma, celebra algo con amigos o pasa a recoger tu orden de camino a casa.</p>
       </div>
     </section>
 
     <section class="section section--flush-top" aria-labelledby="process-title">
       <div class="wrap process">
-        <img class="process__photo" src="assets/images/double-fry-lg.webp"
+        <img class="process__photo" data-reveal="fade" src="assets/images/double-fry-lg.webp"
              width="496" height="372" loading="lazy"
              alt="Pollo frito coreano con la costra crujiente de la doble fritura" data-i18n-attr="alt:img.fry">
         <div>
-          <h2 class="section__title" id="process-title" data-i18n="story.process.title">Cómo lo hacemos</h2>
-          <ol class="steps">
+          <h2 class="section__title" id="process-title" data-reveal="ink" data-i18n="story.process.title">Cómo lo hacemos</h2>
+          <ol class="steps" data-reveal="rows" data-delay="150" data-scrub="steps">
             <li class="step"><h3 class="step__title" data-i18n="story.step1.t">Marinamos</h3><p class="step__text" data-i18n="story.step1.d">El pollo reposa 24 horas en un adobo de ajo, jengibre y especias.</p></li>
             <li class="step"><h3 class="step__title" data-i18n="story.step2.t">Primera fritura</h3><p class="step__text" data-i18n="story.step2.d">A temperatura media, para cocinarlo por dentro y dejarlo jugoso.</p></li>
             <li class="step"><h3 class="step__title" data-i18n="story.step3.t">Reposo</h3><p class="step__text" data-i18n="story.step3.d">Unos minutos fuera del aceite para que suelte la humedad.</p></li>

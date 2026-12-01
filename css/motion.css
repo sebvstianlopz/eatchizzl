@@ -125,6 +125,26 @@
     html.motion .is-in[data-stagger='plate'] > .flavor:hover > img { transform: rotate(4deg); }
   }
 
+  /* Process steps (desktop): a red line follows your reading position and each numeral
+     lights up as you reach its step. js/reveal.js sets --steps-progress and .is-lit. */
+  @media (min-width: 900px) {
+    html.motion [data-scrub='steps'] { position: relative; }
+    html.motion [data-scrub='steps']::before,
+    html.motion [data-scrub='steps']::after {
+      content: ''; position: absolute; left: -1.75rem; top: 0; bottom: 0; width: 2px; border-radius: 2px;
+    }
+    html.motion [data-scrub='steps']::before { background: var(--line-light); }
+    html.motion [data-scrub='steps']::after {
+      background: var(--chili);
+      transform: scaleY(var(--steps-progress, 0)); transform-origin: top;
+    }
+    html.motion [data-scrub='steps'] .step::before {
+      color: var(--muted-light); transform: scale(0.9); transform-origin: left top;
+      transition: color 300ms var(--ease-out), transform 300ms var(--ease-out);
+    }
+    html.motion [data-scrub='steps'] .step.is-lit::before { color: var(--chili); transform: none; }
+  }
+
   /* After an entrance finishes, interactions respond with no leftover delay. */
   html.motion .is-done, html.motion .is-done * { transition-delay: 0s !important; }
 
