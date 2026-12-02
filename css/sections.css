@@ -1,0 +1,30 @@
+/* ─────────────────────────────────────────────────────────────
+   Components added after launch: open-now status pill, experience cards,
+   and the editorial story on Nosotros. Uses the tokens in css/styles.css.
+   ───────────────────────────────────────────────────────────── */
+
+/* ── Open-now status pill ─────────────────────────────────── */
+.status-pill {
+  --dot: var(--chili);
+  display: inline-flex; flex-wrap: wrap; align-items: center; column-gap: 0.45em; row-gap: 0.1em;
+  padding: 0.45em 1em 0.45em 0.85em; border-radius: var(--radius);
+  border: 1px solid color-mix(in srgb, currentColor 35%, transparent);
+  font-size: var(--step--1); line-height: 1.35;
+}
+.status-pill:empty { display: none; }
+.status-pill strong { font-weight: 600; }
+.status-pill__detail { opacity: 0.78; }
+.status-pill__dot { width: 9px; height: 9px; border-radius: 50%; background: var(--dot); flex: none; }
+.status-pill[data-state='open'] { --dot: #3f9a5e; }
+.status-pill[data-state='closing-soon'] { --dot: #e0a028; }
+@media (prefers-reduced-motion: no-preference) {
+  /* Only a live "open" dot breathes, softly. */
+  .status-pill[data-state='open'] .status-pill__dot { animation: status-breathe 2.6s ease-in-out infinite; }
+}
+@keyframes status-breathe {
+  0%, 100% { box-shadow: 0 0 0 0 rgb(63 154 94 / 0.45); }
+  50% { box-shadow: 0 0 0 5px rgb(63 154 94 / 0); }
+}
+.hero__meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; }
+.visit__status { margin-top: 1rem; }
+.reserve-aside__block > .status-pill { margin-top: 0.9rem; }

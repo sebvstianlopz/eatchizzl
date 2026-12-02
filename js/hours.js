@@ -4,7 +4,7 @@ import { formatTime, parseLocalDate } from './reservation.js';
 const SLOT_MINUTES = 30;
 const LAST_SEATING_MINUTES = 60;
 
-const DAY_NAMES = {
+export const DAY_NAMES = {
   es: ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'],
   en: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
 };

@@ -24,6 +24,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600&family=Black+Han+Sans&display=swap">
   <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/motion.css">
+  <link rel="stylesheet" href="css/sections.css">
   <link rel="stylesheet" href="css/atlas.css">
   <link rel="preload" as="image" href="assets/images/hero-chicken-lg.webp">
   <script type="application/ld+json">
@@ -111,7 +112,10 @@
           <span class="hero__hangul" aria-hidden="true">치킨</span>
         </div>
         <div class="hero__copy">
-          <p class="badge" data-i18n="home.badge">Nuevo en Altamira Reserve</p>
+          <div class="hero__meta">
+            <p class="badge" data-i18n="home.badge">Nuevo en Altamira Reserve</p>
+            <p class="status-pill" data-open-status role="status"></p>
+          </div>
           <h1 class="hero__title" data-i18n="home.title">Pollo frito coreano, frito dos veces.</h1>
           <p class="hero__lede" data-i18n="home.lede">Crujiente por fuera, jugoso por dentro y glaseado al momento. Ven a probarlo en San Juan.</p>
           <div class="hero__actions">
@@ -211,6 +215,7 @@
       <div class="visit__panel">
         <h2 class="visit__title" id="visit-title" data-reveal="ink" data-delay="250" data-i18n="visit.title">Te esperamos en Altamira.</h2>
         <address class="visit__address" data-reveal="fade" data-delay="380" data-address>Altamira Reserve, San Juan, PR</address>
+        <div class="visit__status" data-reveal="fade" data-delay="420"><p class="status-pill" data-open-status role="status"></p></div>
         <ul class="hours" data-hours data-reveal="rows" data-delay="450" aria-label="Horario" data-i18n-attr="aria-label:visit.hours"></ul>
         <div class="visit__actions" data-reveal="fade" data-delay="650">
           <a class="btn" href="reservar.html" data-i18n="cta.reserve">Reservar mesa</a>

@@ -6,6 +6,7 @@ import { groupHours, timeSlots } from './hours.js';
 import { createAtlas } from './atlas.js';
 import { initReveal } from './reveal.js';
 import { initGlazePhotos } from './menu-photo.js';
+import { openStatus, statusText, restaurantClock } from './status.js';
 
 let lang = getLang();
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
@@ -25,10 +26,11 @@ function renderDetails() {
   $$('[data-address]').forEach((el) => (el.textContent = `${line1}, ${city}, ${region}`));
   $$('[data-year]').forEach((el) => (el.textContent = new Date().getFullYear()));
   renderHours();
+  renderStatus();
 }
 
 function renderHours() {
-  const today = new Date().getDay();
+  const today = restaurantClock(new Date()).day; // Puerto Rico weekday, like the open-now pill
   const groups = groupHours(CONFIG.hours, lang);
   $$('[data-hours]').forEach((list) => {
     list.replaceChildren(
@@ -48,6 +50,25 @@ function renderHours() {
     );
   });
 }
+
+// Live "open now" pills (Puerto Rico time), refreshed every minute.
+function renderStatus() {
+  const status = openStatus(CONFIG.hours);
+  const { label, detail } = statusText(status, lang);
+  $$('[data-open-status]').forEach((pill) => {
+    pill.dataset.state = status.state;
+    const dot = document.createElement('span');
+    dot.className = 'status-pill__dot';
+    dot.setAttribute('aria-hidden', 'true');
+    const strong = document.createElement('strong');
+    strong.textContent = label;
+    const rest = document.createElement('span');
+    rest.className = 'status-pill__detail';
+    rest.textContent = detail ? `· ${detail}` : '';
+    pill.replaceChildren(dot, strong, rest);
+  });
+}
+setInterval(renderStatus, 60_000);
 
 // ── Language toggle ──────────────────────────────────────────
 function setLang(next) {
