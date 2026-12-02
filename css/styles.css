@@ -378,12 +378,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .fine-print { margin-top: 3rem; color: var(--muted-light); font-size: var(--step--1); max-width: 60ch; }
 
 /* ── Story page ───────────────────────────────────────────── */
-.story-hero-band { background: var(--char); padding-bottom: clamp(2rem, 5vw, 4rem); }
-.story-hero, .story-hero-frame { border-radius: var(--radius-panel); width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--char-2); }
-.story-hero-frame > .story-hero { border-radius: 0; aspect-ratio: auto; }
-@media (max-width: 719px) { .story-hero, .story-hero-frame { aspect-ratio: 4 / 3; } }
-.story-text { display: grid; gap: 1.25rem; max-width: 42rem; font-size: var(--step-1); line-height: 1.6; }
-.story-text p:first-child { font-family: var(--font-display); text-transform: uppercase; font-size: var(--step-4); line-height: 0.98; }
 .process { display: grid; gap: 2.5rem; }
 @media (min-width: 900px) {
   .process { grid-template-columns: 1fr 1fr; gap: 4.5rem; align-items: start; }

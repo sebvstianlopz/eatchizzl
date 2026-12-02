@@ -11,7 +11,7 @@
 //   data-delay="120"       extra delay in ms; data-order="0,2,1" custom stagger order
 //
 // Scroll-linked (reversible, smoothed at 10/s like the mosaic):
-//   data-scrub="craft|watermark|story|steps"
+//   data-scrub="craft|watermark|drift|steps"
 //
 // CSS (css/motion.css) owns every visual state; this file only adds classes and variables.
 import { smoothStep } from './atlas-math.js';
@@ -19,7 +19,7 @@ import {
   viewProgress,
   craftLineOpacity,
   watermarkOffset,
-  storyImageScale,
+  driftOffset,
   stepsProgress,
   groupWordsIntoLines,
   staggerOrder,
@@ -109,8 +109,11 @@ export function initReveal(root = document) {
     watermark(el, p) {
       el.querySelector('.cta-band__mark')?.style.setProperty('transform', `translateY(${watermarkOffset(p)}%)`);
     },
-    story(el, p) {
-      el.querySelector('img')?.style.setProperty('transform', `scale(${storyImageScale(p)})`);
+    drift(el, p) {
+      // `translate` is independent of `transform`, so the drift never fights the landing animation.
+      el.querySelectorAll('[data-depth]').forEach((img) => {
+        img.style.translate = `0 ${driftOffset(p, Number(img.dataset.depth)).toFixed(2)}px`;
+      });
     },
   };
 

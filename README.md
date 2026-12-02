@@ -18,10 +18,12 @@ Plain HTML, CSS and JavaScript with no framework and no build step. It's bilingu
 
 Search the project for `TODO`.
 
-1. **`js/config.js`**: WhatsApp number, phone, address, postal code, Instagram and opening hours.
-   The links, hours lists and reservation time slots on every page come from this file.
-2. **The same details in static HTML**: each page has fallback `href`s (`wa.me/…`, `tel:…`) and a
-   `<script type="application/ld+json">` block (address, phone, hours) for Google. Update them to match `config.js`.
+1. **`js/config.js`**: WhatsApp number, phone, **Postmates store link**, address, postal code, Instagram and opening hours.
+   The links, hours lists, the live "Abierto ahora / Cerrado" pill and reservation time slots on every page come from this file.
+   The open/closed pill always uses Puerto Rico time, whatever the visitor's own clock says.
+2. **The same details in static HTML**: each page has fallback `href`s (`wa.me/…`, `tel:…`, Postmates) and a
+   `<script type="application/ld+json">` block (address, phone, hours) for Google. Update them to match `config.js`;
+   `npm test` fails if a page's WhatsApp, phone or Postmates link doesn't match.
 3. **Prices and menu items** in `menu.html` are placeholders. Edit the Spanish text in the HTML and
    the English text in `js/i18n.js` (same key).
 4. **Photos**: see below.

@@ -4,7 +4,6 @@ import {
   viewProgress,
   craftLineOpacity,
   watermarkOffset,
-  storyImageScale,
   stepsProgress,
   groupWordsIntoLines,
   staggerOrder,
@@ -39,13 +38,6 @@ test('watermark rises from 20% below to rest over the first 55% of the band', ()
   assert.equal(watermarkOffset(1), 0);
 });
 
-test('story image settles from 112% to 100% over the first half', () => {
-  close(storyImageScale(0), 1.12);
-  close(storyImageScale(0.25), 1.06);
-  assert.equal(storyImageScale(0.5), 1);
-  assert.equal(storyImageScale(0.9), 1);
-});
-
 test('steps: progress line and lit steps follow the reading line (55% down the viewport)', () => {
   const vh = 1000;
   const line = 550;
@@ -77,4 +69,12 @@ test('staggerOrder: natural order by default, custom order when given', () => {
   assert.deepEqual(staggerOrder(3), [0, 1, 2]);
   assert.deepEqual(staggerOrder(3, '0,2,1'), [0, 2, 1]);
   assert.deepEqual(staggerOrder(3, 'nonsense'), [0, 1, 2]); // invalid → natural
+});
+
+test('drift: each dish moves from +depth to −depth px as the story passes through the viewport', async () => {
+  const { driftOffset } = await import('../js/motion-math.js');
+  assert.equal(driftOffset(0, 24), 24);
+  assert.equal(driftOffset(0.5, 24), 0);
+  assert.equal(driftOffset(1, 24), -24);
+  assert.equal(driftOffset(0.25, -12), -6); // negative depth drifts the other way
 });

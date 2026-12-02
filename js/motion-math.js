@@ -15,9 +15,6 @@ export const craftLineOpacity = (p, i) => lerp(0.25, 1, seg(p, 0.2 + i * 0.12, 0
 /** Closing band: the 치킨 watermark rises from 20% below to rest (returns a % of its height). */
 export const watermarkOffset = (p) => lerp(20, 0, seg(p, 0, 0.55));
 
-/** Story image: settles from 112% to 100% as it scrolls in. */
-export const storyImageScale = (p) => lerp(1.12, 1, seg(p, 0, 0.5));
-
 const READING_LINE = 0.55; // fraction of the viewport height
 
 /**
@@ -54,3 +51,6 @@ export function staggerOrder(count, custom = '') {
   const valid = order.length === count && [...order].sort((a, b) => a - b).every((n, i) => n === i);
   return valid ? order : natural;
 }
+
+/** Story dishes: each drifts from +depth to −depth px as the section passes (depth varies per dish). */
+export const driftOffset = (p, depth) => lerp(depth, -depth, p);
