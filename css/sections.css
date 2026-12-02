@@ -53,14 +53,14 @@
 }
 .exp-card__title {
   font-family: var(--font-display); font-weight: 400; text-transform: uppercase;
-  font-size: var(--step-2); line-height: 1; letter-spacing: 0.08em;
+  font-size: var(--step-2); line-height: 1; letter-spacing: 0.03em;
 }
 .exp-card__text { font-size: 0.95rem; line-height: 1.5; color: rgb(239 231 218 / 0.88); }
 .exp-card__strip {
   position: absolute; z-index: 2; left: 33%; width: 13%; top: 20%; bottom: 20%;
   display: flex; align-items: center; justify-content: center;
   writing-mode: vertical-rl; letter-spacing: 0.25em;
-  font-family: var(--font-ko); font-size: clamp(1.15rem, 0.8rem + 0.9vw, 1.6rem);
+  font-family: var(--font-ko-text); font-size: clamp(1.15rem, 0.8rem + 0.9vw, 1.6rem);
   background: var(--chili-deep); color: var(--rice);
 }
 .exp-card__cta { font-weight: 600; font-size: 0.9rem; text-decoration: underline; text-decoration-color: var(--chili); text-decoration-thickness: 2px; text-underline-offset: 0.3em; }

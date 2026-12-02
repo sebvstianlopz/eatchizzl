@@ -85,13 +85,13 @@
 }
 .atlas__headline {
   top: 40%; transform: translateY(-50%);
-  font-size: clamp(3rem, 1rem + 8vw, 9.5rem);
+  font-size: clamp(2rem, 0.7rem + 4.4vw, 5.4rem);
   padding-inline: 4%;
 }
 .atlas__phrase {
   top: 50%; transform: translateY(calc(-50% + var(--phrase-rest, 22%)));
   font-family: var(--font-display); text-transform: uppercase; line-height: 0.92;
-  font-size: clamp(2.5rem, 0.5rem + 8vw, 9.5rem);
+  font-size: clamp(1.7rem, 0.5rem + 4.2vw, 5.2rem);
   display: flex; justify-content: center; gap: 0.28em; flex-wrap: nowrap;
   white-space: nowrap;
 }
@@ -132,8 +132,8 @@
   .atlas__brand { top: 25%; }
   .atlas__controls { gap: 6px; }
   .atlas__btn { min-height: 44px; padding: 0 0.9em; font-size: 0.8125rem; }
-  .atlas__headline { top: 45%; font-size: clamp(2.6rem, 1rem + 9vw, 5.5rem); }
-  .atlas__phrase { font-size: clamp(2rem, 0.6rem + 7vw, 4.5rem); --phrase-rest: 120%; }
+  .atlas__headline { top: 45%; font-size: clamp(1.8rem, 0.7rem + 5.4vw, 3.4rem); }
+  .atlas__phrase { font-size: clamp(1.35rem, 0.5rem + 4vw, 2.8rem); --phrase-rest: 120%; }
 }
 
 /* Reduced motion: only the finished mosaic. Text and fragments are not shown. */

@@ -166,7 +166,7 @@ export const EN = {
   'atlas.replay': 'Replay',
 
   // Image descriptions
-  'img.hero': 'Glazed yangnyeom Korean chicken wings with sesame and scallions',
+  'img.hero': 'Korean fried chicken wings glazed in gochujang, with sesame, scallions and lime',
   'img.soy': 'Korean fried chicken with a soy garlic glaze and sesame',
   'img.yangnyeom': 'Korean chicken with a red gochujang glaze, sesame and scallions, over rice',
   'img.honey': 'Golden, crispy Korean fried chicken',
