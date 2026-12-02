@@ -48,6 +48,11 @@ export const EN = {
   'home.flavors.title': 'Three glazes, the same crunch.',
   'home.flavors.intro': 'Every order is fried twice and glazed right before it reaches your table, so it stays crisp.',
   'home.flavors.more': 'See the full menu',
+  'home.exp.title': 'For every craving.',
+  'home.exp.chimaek': 'Fried chicken and a cold beer, the Seoul way. Bring your friends.',
+  'home.exp.bingsu': 'Shaved ice with strawberry, mango or cookies. The sweet finish.',
+  'home.exp.delivery.t': 'Delivery',
+  'home.exp.delivery': 'Rather eat at home? Get it delivered with Postmates.',
   'home.craft.label': 'How we make it',
   'home.craft.1': 'Marinated for 24 hours.',
   'home.craft.2': 'Fried twice.',
@@ -166,6 +171,7 @@ export const EN = {
   'img.interior': 'The Chizzl dining room with its neon sign and bingsu on the table',
   'img.chimaek': 'Fried chicken, fries, tteokbokki and beers to share',
   'img.sides': 'Fries, pickled radish and seven dipping sauces',
+  'img.bingsu': 'Strawberry, mango, almond and cookie bingsu in the dining room',
   'img.fry': 'Korean fried chicken with the crackly crust of the double fry',
 };
 

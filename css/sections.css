@@ -33,3 +33,40 @@
 .hero__order { margin-top: 0.4rem; font-size: var(--step--1); color: var(--muted-dark); }
 .hero__order .link { color: var(--rice); text-decoration-color: var(--chili); }
 .page-intro__actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
+
+/* ── Experience cards (home) ──────────────────────────────────
+   A tall photo, a translucent charcoal panel overlapping it from the right,
+   and a red strip carrying a vertical hangul label where the two meet. */
+.exp-cards { display: grid; gap: 2.5rem; }
+@media (min-width: 900px) { .exp-cards { grid-template-columns: repeat(3, 1fr); gap: 2rem; } }
+.exp-card { position: relative; display: block; aspect-ratio: 9 / 10; color: var(--rice); text-decoration: none; }
+@media (max-width: 559px) { .exp-card { aspect-ratio: 4 / 5; } }
+.exp-card__media { position: absolute; inset: 0 30% 0 0; overflow: hidden; background: var(--char); }
+.exp-card__media img { width: 100%; height: 100%; object-fit: cover; transition: transform 1300ms var(--ease-out); }
+.exp-card__panel {
+  position: absolute; right: 0; top: 10%; bottom: 10%; width: 60%;
+  display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 0.7rem;
+  padding: 1.25rem 1rem 1.25rem 18%; text-align: center;
+  background: rgb(23 18 15 / 0.84);
+  -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px);
+  transition: background-color 300ms var(--ease-out);
+}
+.exp-card__title {
+  font-family: var(--font-display); font-weight: 400; text-transform: uppercase;
+  font-size: var(--step-2); line-height: 1; letter-spacing: 0.08em;
+}
+.exp-card__text { font-size: 0.95rem; line-height: 1.5; color: rgb(239 231 218 / 0.88); }
+.exp-card__strip {
+  position: absolute; z-index: 2; left: 33%; width: 13%; top: 20%; bottom: 20%;
+  display: flex; align-items: center; justify-content: center;
+  writing-mode: vertical-rl; letter-spacing: 0.25em;
+  font-family: var(--font-ko); font-size: clamp(1.15rem, 0.8rem + 0.9vw, 1.6rem);
+  background: var(--chili-deep); color: var(--rice);
+}
+.exp-card__cta { font-weight: 600; font-size: 0.9rem; text-decoration: underline; text-decoration-color: var(--chili); text-decoration-thickness: 2px; text-underline-offset: 0.3em; }
+.exp-card--link:focus-visible { outline-offset: 6px; }
+.exp-more { margin-top: 3.5rem; text-align: center; }
+@media (hover: hover) and (pointer: fine) {
+  .exp-card:hover .exp-card__media img { transform: scale(1.04); }
+  .exp-card:hover .exp-card__panel { background: rgb(36 28 24 / 0.88); }
+}

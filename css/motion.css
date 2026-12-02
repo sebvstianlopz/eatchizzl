@@ -151,6 +151,33 @@
   @keyframes error-in { from { opacity: 0; transform: translateY(-4px); } }
   @keyframes status-in { from { opacity: 0; transform: scale(0.97); } }
 
+  /* Experience cards: photo opens like a curtain, panel slides in from the right,
+     the red strip grows down from the top. 120ms between cards. */
+  html.motion [data-stagger='card'] > * .exp-card__media {
+    clip-path: inset(0 100% 0 0);
+    transition: clip-path 900ms var(--ease-in-out) calc(var(--delay, 0ms) + var(--i, 0) * 120ms);
+  }
+  html.motion [data-stagger='card'] > * .exp-card__media img {
+    transform: scale(1.08);
+    transition-delay: calc(var(--delay, 0ms) + var(--i, 0) * 120ms);
+  }
+  html.motion [data-stagger='card'] > * .exp-card__panel {
+    opacity: 0; transform: translateX(24px);
+    transition: opacity 700ms var(--ease-out), transform 700ms var(--ease-out), background-color 300ms var(--ease-out);
+    transition-delay: calc(var(--delay, 0ms) + var(--i, 0) * 120ms + 250ms);
+  }
+  html.motion [data-stagger='card'] > * .exp-card__strip {
+    transform: scaleY(0); transform-origin: top;
+    transition: transform 700ms var(--ease-out) calc(var(--delay, 0ms) + var(--i, 0) * 120ms + 420ms);
+  }
+  html.motion .is-in[data-stagger='card'] > * .exp-card__media { clip-path: inset(0); }
+  html.motion .is-in[data-stagger='card'] > * .exp-card__media img,
+  html.motion .is-in[data-stagger='card'] > * .exp-card__panel,
+  html.motion .is-in[data-stagger='card'] > * .exp-card__strip { opacity: 1; transform: none; }
+  @media (hover: hover) and (pointer: fine) {
+    html.motion .is-in[data-stagger='card'] > * > .exp-card:hover .exp-card__media img { transform: scale(1.04); }
+  }
+
   /* After an entrance finishes, interactions respond with no leftover delay. */
   html.motion .is-done, html.motion .is-done * { transition-delay: 0s !important; }
 
