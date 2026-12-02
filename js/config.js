@@ -19,7 +19,7 @@ export const CONFIG = {
   instagramHandle: '@eatchizzl',
 
   // Delivery: Chizzl's Postmates store page (used by every "Pedir en Postmates" link).
-  postmates: 'https://postmates.com/', // TODO: paste Chizzl's Postmates store link
+  postmates: 'https://postmates.com/store/chizzl-san-juan/Qj4srnQFWe6HygWNjWCNAQ',
 
   address: {
     line1: 'Altamira Reserve', // TODO: street address / suite
