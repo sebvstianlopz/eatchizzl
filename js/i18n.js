@@ -36,6 +36,9 @@ export const EN = {
   'cta.whatsapp': 'Reserve on WhatsApp',
   'cta.call': 'Call',
   'cta.directions': 'Get directions',
+  'cta.postmates': 'Order on Postmates',
+  'home.order': 'Rather eat at home?',
+  'menu.order': 'Order delivery on Postmates',
 
   // Home
   'home.badge': 'New in Altamira Reserve',

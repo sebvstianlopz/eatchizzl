@@ -28,3 +28,8 @@
 .hero__meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; }
 .visit__status { margin-top: 1rem; }
 .reserve-aside__block > .status-pill { margin-top: 0.9rem; }
+
+/* ── Postmates ordering ───────────────────────────────────── */
+.hero__order { margin-top: 0.4rem; font-size: var(--step--1); color: var(--muted-dark); }
+.hero__order .link { color: var(--rice); text-decoration-color: var(--chili); }
+.page-intro__actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }

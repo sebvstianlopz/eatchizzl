@@ -22,6 +22,7 @@ function renderDetails() {
   $$('[data-phone-text]').forEach((el) => (el.textContent = CONFIG.phoneDisplay));
   $$('[data-maps]').forEach((a) => (a.href = mapsUrl()));
   $$('[data-ig]').forEach((a) => (a.href = CONFIG.instagram));
+  $$('[data-postmates]').forEach((a) => (a.href = CONFIG.postmates));
   $$('[data-ig-text]').forEach((el) => (el.textContent = CONFIG.instagramHandle));
   $$('[data-address]').forEach((el) => (el.textContent = `${line1}, ${city}, ${region}`));
   $$('[data-year]').forEach((el) => (el.textContent = new Date().getFullYear()));

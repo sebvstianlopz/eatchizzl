@@ -23,3 +23,20 @@ for (const page of pages) {
     for (const [, n] of html.matchAll(/data-phone-text>([^<]+)</g)) assert.equal(n, CONFIG.phoneDisplay);
   });
 }
+
+test('Postmates link is set in config and is an https URL', () => {
+  assert.match(CONFIG.postmates, /^https:\/\//);
+});
+
+for (const page of pages) {
+  test(`${page}: every Postmates link matches config.js and opens safely`, () => {
+    const html = readFileSync(new URL(page, root), 'utf8');
+    const links = [...html.matchAll(/<a\b[^>]*\bdata-postmates\b[^>]*>/g)].map((m) => m[0]);
+    assert.ok(links.length > 0, 'page has at least one Postmates link');
+    for (const tag of links) {
+      assert.equal(tag.match(/href="([^"]+)"/)?.[1], CONFIG.postmates);
+      assert.match(tag, /target="_blank"/);
+      assert.match(tag, /rel="noopener"/);
+    }
+  });
+}
